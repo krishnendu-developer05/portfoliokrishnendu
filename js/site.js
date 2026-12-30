@@ -1,12 +1,18 @@
 /* Shared behaviour for all demos */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const STILL=document.documentElement.classList.contains('still'),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
-const subs=[];let tick=0;const run=()=>{tick=0;const y=scrollY,h=innerHeight,m=document.documentElement.scrollHeight-h;subs.forEach(f=>f(y,h,m>0?clamp(y/m):0))};
+/* sections are measured once and again only when the page changes size, so scrolling never has to measure anything */
+const geo=new Map();let PH=0;const box=e=>{let g=geo.get(e);if(!g){const r=e.getBoundingClientRect();geo.set(e,g={top:r.top+scrollY,h:r.height})}return g},remeasure=()=>{geo.clear();PH=0;queue()};
+/* writes a style only when its value really changed */
+const put=(e,k,v)=>{const c=e._s||(e._s={});if(c[k]!==v)e.style[k]=c[k]=v};
+/* heavy preparation waits until the splash has left the screen */
+const afterSplash=f=>{const s=$('#spl');s&&!STILL?s.addEventListener('gone',f,{once:true}):f()},idle=f=>window.requestIdleCallback?requestIdleCallback(f,{timeout:600}):setTimeout(f,60);
+let Y=0;const subs=[];let tick=0;const run=()=>{tick=0;const y=Y=scrollY,h=innerHeight;if(!PH)PH=document.documentElement.scrollHeight;const m=PH-h;subs.forEach(f=>f(y,h,m>0?clamp(y/m):0))};
 const queue=()=>{if(!tick)tick=requestAnimationFrame(run)};const onScroll=f=>{subs.push(f);queue()};
-addEventListener('scroll',queue,{passive:true});addEventListener('resize',queue);addEventListener('load',queue);
+addEventListener('scroll',queue,{passive:true});addEventListener('resize',remeasure);addEventListener('load',remeasure);new ResizeObserver(remeasure).observe(document.body);
 const mix=(a,b,t)=>'rgb('+[1,3,5].map(i=>Math.round(lerp(parseInt(a.slice(i,i+2),16),parseInt(b.slice(i,i+2),16),t))).join(',')+')';
 /* progress of an element through the viewport: 0 when its top reaches the top, 1 when its bottom reaches the bottom */
-const through=(e,h)=>{const r=e.getBoundingClientRect();return clamp(-r.top/Math.max(1,r.height-h))};
+const through=(e,h)=>{const g=box(e);return clamp((Y-g.top)/Math.max(1,g.h-h))};
 const seen=(e,f,o={threshold:.05})=>{const io=new IntersectionObserver(x=>f(x[x.length-1].isIntersecting),o);io.observe(e)};
 {const io=new IntersectionObserver(x=>x.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08});$$('.rv').forEach(e=>io.observe(e));
 const nav=$('.nav'),mb=$('.mb');mb.onclick=()=>mb.setAttribute('aria-expanded',nav.classList.toggle('open'));nav.addEventListener('click',e=>{if(e.target.closest('ul')){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});

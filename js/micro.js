@@ -1,9 +1,9 @@
 /* small responses to touch, hover and typing */
-{const sp=$('#spl');if(sp){const off=()=>sp.remove();sp.addEventListener('animationend',e=>{if(e.target===sp)off()});sp.addEventListener('click',()=>{sp.style.animation='sE .6s cubic-bezier(.76,0,.24,1) forwards'});if(STILL)off()}
+{const sp=$('#spl');if(sp){const off=()=>{sp.dispatchEvent(new Event('gone'));sp.remove()};sp.addEventListener('animationend',e=>{if(e.target===sp)off()});sp.addEventListener('click',()=>{sp.style.animation='sE .6s cubic-bezier(.76,0,.24,1) forwards'});if(STILL)off()}
 /* press ripple */
 document.addEventListener('pointerdown',e=>{const b=!STILL&&e.target.closest('.btn,.ib,.cn li');if(!b||b.classList.contains('hold'))return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height)*2.1;s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;b.append(s);s.addEventListener('animationend',()=>s.remove())});
 /* the menu marks where you are */
-{const L=$$('.nav ul a').filter(a=>a.hash!=='#contact').map(a=>[a,$(a.hash)]);onScroll((y,h)=>{let on=null;L.forEach(p=>{if(p[1]&&p[1].getBoundingClientRect().top<h*.5)on=p[0]});const c=$('#contact').getBoundingClientRect().top<h*.5;L.forEach(p=>p[0]===on&&!c?p[0].setAttribute('aria-current','true'):p[0].removeAttribute('aria-current'))})}
+{const L=$$('.nav ul a').filter(a=>a.hash!=='#contact').map(a=>[a,$(a.hash)]);let cur;onScroll((y,h)=>{let on=null;L.forEach(p=>{if(p[1]&&box(p[1]).top-y<h*.5)on=p[0]});const c=box($('#contact')).top-y<h*.5;if(c)on=null;if(on===cur)return;cur=on;L.forEach(p=>p[0]===on?p[0].setAttribute('aria-current','true'):p[0].removeAttribute('aria-current'))})}
 /* copy turns into a tick */
 $$('.cn [data-copy]').forEach(b=>{const o=b.innerHTML;b.addEventListener('click',()=>setTimeout(()=>{b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.500l4.500 4.500L19 7.500"/></svg>';b.classList.add('dn');clearTimeout(b.t);b.t=setTimeout(()=>{b.innerHTML=o;b.classList.remove('dn')},1600)}))});
 /* a tick when a field is good to go */
