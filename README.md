@@ -8,22 +8,29 @@ Personal engineering portfolio of **Krishnendu Roy** — Full-Stack Engineer and
 
 ## Design: Sunrise Trek
 
-The page is one mountain day, from sunrise to starlight.
+The page is one mountain day, from sunrise to starlight, in light and dark mode.
 
-- **Featured projects** ride past as cable cars, with a details dialog for each.
+- **Featured projects** ride past as cable cars you can swipe, with a details dialog for each.
 - **Leadership & PR journey** is a scroll-driven climb: each role appears at its own stop on the trail.
 - **Verified engineering stack** rises as mountains over a short film.
+- **About** covers how I work, my strengths, education and what I enjoy outside code.
 - **Contact form** delivers through Web3Forms, then a paper plane carries the message to the summit.
-- **Responsive** on phones, tablets and desktops, with an option to turn animations off.
+- **Love counter** is one public number in Cloud Firestore; `firestore.rules` only allows adding one at a time.
 
 ## Structure
 
 - `index.html`: content, page styles and page script
 - `css/base.css`: shared styles
-- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `cases.js` (project details)
+- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `love.js` (counter), `flags.js`, `micro.js`, `cases.js` (project details)
 - `img/`: photos, film and icons
 
-Plain HTML, CSS and JavaScript. No build step. Fonts: Gloock and Figtree.
+Plain HTML, CSS and JavaScript. No build step. Font: Mona Sans.
+
+## Deploy
+
+```
+npx -y firebase-tools deploy --only hosting
+```
 
 ---
 
