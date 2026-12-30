@@ -1,5 +1,5 @@
 /* small responses to touch, hover and typing */
-{const root=document.documentElement,sp=$('#spl');if(sp){const off=()=>{try{sessionStorage.setItem('sp','1')}catch(e){}sp.remove()};sp.addEventListener('animationend',e=>{if(e.target===sp)off()});sp.addEventListener('click',off);if(root.matches('.nosp,.still'))sp.remove()}
+{const sp=$('#spl');if(sp){const off=()=>sp.remove();sp.addEventListener('animationend',e=>{if(e.target===sp)off()});sp.addEventListener('click',()=>{sp.style.animation='sE .6s cubic-bezier(.76,0,.24,1) forwards'});if(STILL)off()}
 /* press ripple */
 document.addEventListener('pointerdown',e=>{const b=!STILL&&e.target.closest('.btn,.ib,.cn li');if(!b||b.classList.contains('hold'))return;const r=b.getBoundingClientRect(),s=document.createElement('span'),d=Math.max(r.width,r.height)*2.1;s.className='rp';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left}px;top:${e.clientY-r.top}px`;b.append(s);s.addEventListener('animationend',()=>s.remove())});
 /* the menu marks where you are */
