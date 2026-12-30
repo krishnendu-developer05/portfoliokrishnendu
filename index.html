@@ -1,10 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <!-- Primary Meta Tags -->
   <title>Krishnendu Roy — Full-Stack Engineer &amp; AI Builder | Kolkata, IN</title>
   <meta name="title" content="Krishnendu Roy — Full-Stack Engineer &amp; AI Builder | Kolkata, IN" />
@@ -23,33 +18,24 @@
   <meta property="og:description"
     content="Engineering Intelligent Systems. Building Products That Matter. RapidCare, MuleShield, PujaGhar, PR &amp; Outreach." />
   <meta property="og:image"
-    content="https://krishnendu-developer05.github.io/portfoliokrishnendu/assets/krishnendu-builder-cutout.png" />
+    content="https://krishnendu-developer05.github.io/portfoliokrishnendu/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://krishnendu-developer05.github.io/portfoliokrishnendu/" />
-  <meta property="twitter:title" content="Krishnendu Roy — Full-Stack Engineer &amp; AI Builder" />
-  <meta property="twitter:description" content="Engineering Intelligent Systems. Building Products That Matter." />
-  <meta property="twitter:image"
-    content="https://krishnendu-developer05.github.io/portfoliokrishnendu/assets/krishnendu-builder-cutout.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://krishnendu-developer05.github.io/portfoliokrishnendu/" />
+  <meta name="twitter:title" content="Krishnendu Roy — Full-Stack Engineer &amp; AI Builder" />
+  <meta name="twitter:description" content="Engineering Intelligent Systems. Building Products That Matter." />
+  <meta name="twitter:image"
+    content="https://krishnendu-developer05.github.io/portfoliokrishnendu/img/share.jpg" />
 
   <!-- Theme & Favicon -->
-  <meta name="theme-color" content="#05070D" />
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2305070D'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300D98B'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#ff9a6b" />
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="img/icon-180.png" />
 
-  <!-- Typography: Plus Jakarta Sans + Instrument Serif Italic + JetBrains Mono -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
-    rel="stylesheet" />
-
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=22" />
-
-  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -91,1108 +77,110 @@
     ]
   }
   </script>
-</head>
 
-<body>
-
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <!-- Hidden SVG Filter for GooeyNav Liquid Metaball Effect -->
-  <svg class="gooey-nav-svg-defs" aria-hidden="true"
-    style="position: absolute; width: 0; height: 0; pointer-events: none; overflow: hidden;">
-    <defs>
-      <filter id="gooey-nav-filter" color-interpolation-filters="sRGB">
-        <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
-        <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -8" result="goo" />
-        <feComposite in="SourceGraphic" in2="goo" operator="atop" />
-      </filter>
-    </defs>
-  </svg>
-
-  <!-- ============ STICKY NAVIGATION TOPBAR ============ -->
-  <header class="topbar">
-    <!-- Glowing Scroll Progress Bar -->
-    <div class="scroll-progress-line" id="scrollProgressLine" aria-hidden="true"></div>
-    <div class="topbar-inner">
-      <a class="brand" href="#top">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>Krishnendu Roy</span>
-      </a>
-
-      <!-- Desktop Links: GooeyNav (React Bits Component System) -->
-      <nav class="gooey-nav-wrap nav-links" aria-label="Primary Navigation" id="gooeyNav">
-        <div class="gooey-nav-frame" id="gooeyNavFrame">
-          <!-- Gooey SVG filter layer for liquid metaball and droplet bursts -->
-          <div class="gooey-nav__filter-layer" aria-hidden="true">
-            <div class="gooey-nav__pill" id="gooeyNavPill"></div>
-            <div class="gooey-nav__particles" id="gooeyNavParticles"></div>
-          </div>
-          <!-- Clean text navigation links -->
-          <div class="gooey-nav__items" id="gooeyNavItems">
-            <a href="#top" class="gooey-nav__link active" data-index="0">Home</a>
-            <a href="#projects" class="gooey-nav__link" data-index="1">Projects</a>
-            <a href="#pr" class="gooey-nav__link" data-index="2">PR &amp; Journey</a>
-            <a href="#skills" class="gooey-nav__link" data-index="3">Skills</a>
-            <a href="#contact" class="gooey-nav__link" data-index="4">Contact</a>
-            <a href="#id-card" class="gooey-nav__link" data-index="5" id="idCardNavLink">ID Card</a>
-          </div>
-        </div>
-      </nav>
-
-      <!-- CTA & Mobile Toggle -->
-      <div class="nav-actions">
-        <a class="btn-minimal btn-minimal-primary" href="#contact">Let's Talk</a>
-        <button class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false"
-          aria-controls="mobileDrawer">
-          <span class="hamburger-lines" aria-hidden="true">
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-            <span class="hamburger-line"></span>
-          </span>
-          <span class="mobile-menu-text">Menu</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- ============ MOBILE NAVIGATION DRAWER ============ -->
-  <div class="drawer-backdrop" id="drawerBackdrop"></div>
-  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile Navigation Drawer" aria-hidden="true">
-    <div class="drawer-header">
-      <div class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span>Krishnendu Roy</span>
-      </div>
-      <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Close navigation drawer">
-        <span class="close-cross" aria-hidden="true">&times;</span>
-        <span>Back</span>
-      </button>
-    </div>
-    <nav class="drawer-nav">
-      <a href="#top" class="mobile-nav-link active">
-        <span>Home</span>
-        <span class="drawer-nav-num">01</span>
-      </a>
-      <a href="#projects" class="mobile-nav-link">
-        <span>Projects</span>
-        <span class="drawer-nav-num">02</span>
-      </a>
-      <a href="#pr" class="mobile-nav-link">
-        <span>PR &amp; Journey</span>
-        <span class="drawer-nav-num">03</span>
-      </a>
-      <a href="#skills" class="mobile-nav-link">
-        <span>Skills</span>
-        <span class="drawer-nav-num">04</span>
-      </a>
-      <a href="#contact" class="mobile-nav-link">
-        <span>Contact</span>
-        <span class="drawer-nav-num">05</span>
-      </a>
-      <a href="#id-card" class="mobile-nav-link" id="mobileIdCardLink">
-        <span>ID Card</span>
-        <span class="drawer-nav-num">06</span>
-      </a>
-    </nav>
-    <div class="drawer-footer">
-      <a class="btn-minimal btn-minimal-primary" href="#contact" style="width: 100%;">Let's Talk</a>
-      <div class="drawer-socials">
-        <a class="btn-minimal btn-minimal-ghost" href="https://github.com/krishnendu-developer05" target="_blank"
-          rel="noopener">GitHub</a>
-        <a class="btn-minimal btn-minimal-ghost" href="https://www.linkedin.com/in/krishnendu-roy-975970386"
-          target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </aside>
-
-  <!-- ============ 3D PHYSICS LANYARD ID CARD MODAL ============ -->
-  <div class="lanyard-backdrop" id="lanyardBackdrop" aria-hidden="true"></div>
-  <aside class="lanyard-modal" id="lanyardModal" role="dialog" aria-modal="true" aria-label="Krishnendu Roy 3D ID Card"
-    aria-hidden="true">
-    <div class="lanyard-modal-header">
-      <div class="lanyard-brand-badge">
-        <span class="status-pulse-dot" aria-hidden="true"></span>
-        <span class="lanyard-brand-text">KRISHNENDU ROY // PASS</span>
-      </div>
-      <div class="lanyard-modal-controls">
-        <button class="btn-minimal btn-minimal-ghost" id="lanyardFlipBtn" aria-label="Flip 3D badge">Flip Card</button>
-        <button class="btn-minimal btn-minimal-ghost" id="lanyardCloseBtn" aria-label="Close ID card modal"><span
-            class="close-cross" aria-hidden="true">&times;</span> <span>Back</span></button>
-      </div>
-    </div>
-
-    <!-- Full Screen Stage Container -->
-    <div class="lanyard-stage-container" id="lanyardStageContainer">
-      <!-- Physics rope strap canvas -->
-      <canvas id="lanyardCanvas" class="lanyard-canvas"></canvas>
-
-      <!-- 3D Physics Suspended Badge Card Wrap -->
-      <div class="lanyard-card-wrap" id="lanyardCardWrap">
-        <!-- Metal Swivel Clasp -->
-        <div class="lanyard-clip" aria-hidden="true">
-          <div class="lanyard-clip-bracket"></div>
-          <div class="lanyard-clip-ring"></div>
-          <div class="lanyard-clip-clasp"></div>
-        </div>
-
-        <!-- 3D Flippable Card -->
-        <div class="lanyard-card" id="lanyardCard">
-
-          <!-- Card Front Face: Image Fills Whole Card with Only Name and Email -->
-          <div class="lanyard-face lanyard-face-front lanyard-face-fullbleed">
-            <div class="lanyard-holo-sheen" aria-hidden="true"></div>
-
-            <div class="lanyard-full-photo">
-              <picture class="lanyard-card-picture">
-                <source srcset="assets/krishnendu-id-front.webp" type="image/webp" />
-                <img src="assets/krishnendu-id-front.png" alt="Krishnendu Roy" class="lanyard-bg-img" width="560"
-                  height="850" />
-              </picture>
-            </div>
-
-            <div class="lanyard-front-overlay">
-              <h2 class="lanyard-name-pure">Krishnendu Roy</h2>
-              <a href="mailto:krishnenduroy607@gmail.com" class="lanyard-email-pure">krishnenduroy607@gmail.com</a>
-            </div>
-          </div>
-
-          <!-- Card Back Face: Only the transparent QR code -->
-          <div class="lanyard-face lanyard-face-back lanyard-face-back-qr">
-            <div class="lanyard-qr-wrapper">
-              <picture>
-                <source srcset="assets/krishnendu-qr.webp" type="image/webp" />
-                <img src="assets/krishnendu-qr.png" alt="Krishnendu Roy QR Code" class="lanyard-qr-img" width="230"
-                  height="230" />
-              </picture>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </aside>
-
-  <main id="main">
-
-    <!-- ============ HERO SECTION ============ -->
-    <section class="hero" id="top">
-      <div class="container">
-        <div class="hero-grid">
-
-          <!-- Text Column -->
-          <div class="hero-content">
-
-            <h1 class="hero-headline">
-              Engineering Intelligent Systems.<br />
-              Building <span class="italic-serif text-emerald">Products</span> That Matter.
-            </h1>
-
-            <p class="hero-desc">
-              Computer Science &amp; Engineering student (2025–2029) at <strong>Academy of Technology</strong>, Kolkata.
-              Building responsive full-stack applications and agentic systems with spec-driven engineering.
-            </p>
-
-          </div>
-
-          <!-- Hero 3D Holographic ProfileCard (React-Bits Theme) -->
-          <div class="hero-visual">
-            <div class="profile-card-wrap" id="heroProfileCardWrap">
-              <div class="profile-card" id="heroProfileCard">
-                <!-- Card Header: Handle (Clean, no circular tag) -->
-                <div class="profile-card__header">
-                  <span class="profile-card__handle">@krishnendu-developer05</span>
-                </div>
-
-                <!-- Minimal Smooth Hero Image Carousel -->
-                <div class="hero-carousel" id="heroCarousel" role="region" aria-label="Krishnendu Roy Photographs">
-                  <div class="hero-carousel__track" id="heroCarouselTrack">
-
-                    <div class="hero-carousel__slide is-active" data-index="0" aria-hidden="false">
-                      <picture>
-                        <source srcset="assets/mine-1.webp" type="image/webp" />
-                        <img src="assets/mine-1.jpg" alt="Krishnendu Roy" width="500" height="625" fetchpriority="high" class="hero-carousel__img" />
-                      </picture>
-                    </div>
-
-                    <div class="hero-carousel__slide" data-index="1" aria-hidden="true">
-                      <picture>
-                        <source srcset="assets/mine-2.webp" type="image/webp" />
-                        <img src="assets/mine-2.jpg" alt="Krishnendu Roy" width="500" height="625" loading="lazy" class="hero-carousel__img" />
-                      </picture>
-                    </div>
-
-                    <div class="hero-carousel__slide" data-index="2" aria-hidden="true">
-                      <picture>
-                        <source srcset="assets/mine-3.webp" type="image/webp" />
-                        <img src="assets/mine-3.jpg" alt="Krishnendu Roy" width="500" height="625" loading="lazy" class="hero-carousel__img" />
-                      </picture>
-                    </div>
-
-                    <div class="hero-carousel__slide" data-index="3" aria-hidden="true">
-                      <picture>
-                        <source srcset="assets/mine-4.webp" type="image/webp" />
-                        <img src="assets/mine-4.jpg" alt="Krishnendu Roy" width="500" height="625" loading="lazy" class="hero-carousel__img" />
-                      </picture>
-                    </div>
-
-                    <div class="hero-carousel__slide" data-index="4" aria-hidden="true">
-                      <picture>
-                        <source srcset="assets/mine-5.webp" type="image/webp" />
-                        <img src="assets/mine-5.jpg" alt="Krishnendu Roy" width="500" height="625" loading="lazy" class="hero-carousel__img" />
-                      </picture>
-                    </div>
-
-                  </div>
-                </div>
-
-                <!-- User Info & Contact Action (Clean, No Fake/Shipped Statistics) -->
-                <div class="profile-card__footer">
-                  <div class="profile-card__info">
-                    <div class="profile-card__name">Krishnendu Roy</div>
-                    <div class="profile-card__title">Full-Stack &amp; AI Builder</div>
-                  </div>
-                  <a class="profile-card__contact-btn" href="#contact">
-                    <span>Contact</span>
-                    <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS SECTION (COMPACT ACCORDION DROPDOWNS) ============ -->
-    <section class="section" id="projects">
-      <div class="container">
-
-        <div class="section-head">
-          <h2 class="section-title">Featured <span class="italic-serif text-emerald">Projects</span>.</h2>
-        </div>
-
-        <!-- Compact Project Dropdown Cards -->
-        <div class="projects-accordion-list">
-
-          <!-- PROJECT 01: RapidCare -->
-          <article class="project-accordion-card" data-category="live">
-            <header class="project-acc-header" tabindex="0" role="button" aria-expanded="false">
-              <div class="project-acc-heading-row">
-                <h3 class="project-acc-title">RapidCare</h3>
-                <span class="project-acc-toggle" aria-hidden="true">Details [+]</span>
-              </div>
-              <p class="project-acc-brief">
-                Synchronized emergency ambulance dispatch platform with automated nearest-driver assignment and live
-                hospital bed vacancy tracking.
-              </p>
-              <div class="project-acc-footer-row">
-                <div class="project-acc-tags-preview">
-                  <span class="acc-mini-chip">PostgreSQL</span>
-                  <span class="acc-mini-chip">Leaflet.js</span>
-                  <span class="acc-mini-chip">C++ Dispatch</span>
-                </div>
-                <div class="project-acc-header-actions">
-                  <a class="btn-acc-live specular-button" href="https://rapidcare-4gzf.onrender.com/choose_User/"
-                    target="_blank" rel="noopener" onclick="event.stopPropagation()">
-                    <canvas class="specular-button__light" aria-hidden="true"></canvas>
-                    <span class="specular-button__label">
-                      <span class="live-dot" aria-hidden="true"></span>
-                      <span>Live Prototype</span>
-                      <span class="live-arrow" aria-hidden="true">↗</span>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </header>
-
-            <div class="project-acc-body">
-              <div class="project-acc-content">
-                <div class="project-acc-grid">
-                  <div>
-                    <div class="acc-label">Problem &amp; Solution</div>
-                    <p class="acc-text">
-                      Manual phone dispatch and lack of bed visibility cause critical transit delays in emergencies.
-                      RapidCare solves this with real-time GPS telemetry via Leaflet.js and live hospital
-                      synchronization.
-                    </p>
-                    <ul class="acc-feature-list">
-                      <li>OTP-verified booking state machine with nearest-driver allocation.</li>
-                      <li>Turn-by-turn live coordinate tracking via Leaflet.js &amp; OpenStreetMap.</li>
-                      <li>Hospital bed vacancy &amp; ICU directory with inbound patient triage.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <div class="acc-label">Tech Stack</div>
-                    <div class="acc-tech-pills">
-                      <span class="tech-chip">Node.js</span>
-                      <span class="tech-chip">Express</span>
-                      <span class="tech-chip">Leaflet.js</span>
-                      <span class="tech-chip">PostgreSQL</span>
-                      <span class="tech-chip">C++ Dispatch</span>
-                    </div>
-
-                    <div class="acc-actions">
-                      <a class="btn-minimal btn-minimal-primary" href="https://rapidcare-4gzf.onrender.com/choose_User/"
-                        target="_blank" rel="noopener">
-                        <span>Launch App ↗</span>
-                      </a>
-                      <button class="btn-minimal btn-minimal-secondary" data-open-cockpit="rapidcare">
-                        <span>Case Study</span>
-                      </button>
-                      <a class="btn-minimal btn-minimal-ghost"
-                        href="https://github.com/krishnendu-developer05/RAPIDCARE_SIH" target="_blank" rel="noopener">
-                        <span>GitHub Code ↗</span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 02: MuleShield -->
-          <article class="project-accordion-card" data-category="ai fintech">
-            <header class="project-acc-header" tabindex="0" role="button" aria-expanded="false">
-              <div class="project-acc-heading-row">
-                <h3 class="project-acc-title">MuleShield</h3>
-                <span class="project-acc-toggle" aria-hidden="true">Details [+]</span>
-              </div>
-              <p class="project-acc-brief">
-                Graph-based financial forensic engine analyzing account relationships, circular transaction cycles, and
-                rapid pass-through velocities.
-              </p>
-              <div class="project-acc-footer-row">
-                <div class="project-acc-tags-preview">
-                  <span class="acc-mini-chip">Python / TS</span>
-                  <span class="acc-mini-chip">Graph DFS</span>
-                  <span class="acc-mini-chip">C++ Kernels</span>
-                </div>
-                <div class="project-acc-header-actions">
-                  <a class="btn-acc-live specular-button" href="https://muleshield-sooty.vercel.app" target="_blank"
-                    rel="noopener" onclick="event.stopPropagation()">
-                    <canvas class="specular-button__light" aria-hidden="true"></canvas>
-                    <span class="specular-button__label">
-                      <span class="live-dot" aria-hidden="true"></span>
-                      <span>Live Prototype</span>
-                      <span class="live-arrow" aria-hidden="true">↗</span>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </header>
-
-            <div class="project-acc-body">
-              <div class="project-acc-content">
-                <div class="project-acc-grid">
-                  <div>
-                    <div class="acc-label">Problem &amp; Solution</div>
-                    <p class="acc-text">
-                      Criminal syndicates disperse stolen funds across fast-payment networks through chains of mule
-                      accounts. MuleShield uses graph topology algorithms (Tarjan SCC, DFS) to isolate high-risk
-                      money-mule rings.
-                    </p>
-                    <ul class="acc-feature-list">
-                      <li>Multi-hop graph cycle traversal and circular layering heuristics.</li>
-                      <li>Rapid pass-through fund velocity and smurfing detection.</li>
-                      <li>Forensic investigator dashboard with risk-gated intervention concept.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <div class="acc-label">Tech Stack</div>
-                    <div class="acc-tech-pills">
-                      <span class="tech-chip">Next.js</span>
-                      <span class="tech-chip">React</span>
-                      <span class="tech-chip">Python / TS</span>
-                      <span class="tech-chip">Graph DFS</span>
-                      <span class="tech-chip">C++ Kernels</span>
-                    </div>
-
-                    <div class="acc-actions">
-                      <a class="btn-minimal btn-minimal-primary" href="https://muleshield-sooty.vercel.app"
-                        target="_blank" rel="noopener">
-                        <span>Live Prototype ↗</span>
-                      </a>
-                      <button class="btn-minimal btn-minimal-secondary" data-open-cockpit="muleshield">
-                        <span>Case Study</span>
-                      </button>
-                      <a class="btn-minimal btn-minimal-ghost"
-                        href="https://github.com/krishnendu-developer05/MULESHILD" target="_blank" rel="noopener">
-                        <span>GitHub Code ↗</span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 03: PujaGhar -->
-          <article class="project-accordion-card" data-category="live">
-            <header class="project-acc-header" tabindex="0" role="button" aria-expanded="false">
-              <div class="project-acc-heading-row">
-                <h3 class="project-acc-title">PujaGhar (শুভক্ষণ)</h3>
-                <span class="project-acc-toggle" aria-hidden="true">Details [+]</span>
-              </div>
-              <p class="project-acc-brief">
-                Digital platform organizing verified Bengali purohit scheduling, authentic ritual supplies marketplace,
-                and daily Geeta Paath discourses.
-              </p>
-              <div class="project-acc-footer-row">
-                <div class="project-acc-tags-preview">
-                  <span class="acc-mini-chip">Next.js</span>
-                  <span class="acc-mini-chip">React</span>
-                  <span class="acc-mini-chip">C++ Search Trie</span>
-                </div>
-                <div class="project-acc-header-actions">
-                  <a class="btn-acc-live specular-button" href="https://pujopurohit.vercel.app" target="_blank"
-                    rel="noopener" onclick="event.stopPropagation()">
-                    <canvas class="specular-button__light" aria-hidden="true"></canvas>
-                    <span class="specular-button__label">
-                      <span class="live-dot" aria-hidden="true"></span>
-                      <span>Live Prototype</span>
-                      <span class="live-arrow" aria-hidden="true">↗</span>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </header>
-
-            <div class="project-acc-body">
-              <div class="project-acc-content">
-                <div class="project-acc-grid">
-                  <div>
-                    <div class="acc-label">Problem &amp; Solution</div>
-                    <p class="acc-text">
-                      Bengal's religious services sector is decentralized and lacks authentic booking or transparent
-                      pricing. PujaGhar connects families with verified purohits, samagri packages, and educational
-                      scriptures.
-                    </p>
-                    <ul class="acc-feature-list">
-                      <li>Verified Purohit scheduling for pujas, homs, and yagyas.</li>
-                      <li>Pujar Haat: integrated ritual supplies and samagri marketplace.</li>
-                      <li>Geeta Paath: daily digitized shloka interpretations and translations.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <div class="acc-label">Tech Stack</div>
-                    <div class="acc-tech-pills">
-                      <span class="tech-chip">Next.js</span>
-                      <span class="tech-chip">React</span>
-                      <span class="tech-chip">Node.js</span>
-                      <span class="tech-chip">Vercel</span>
-                      <span class="tech-chip">C++ Search Trie</span>
-                    </div>
-
-                    <div class="acc-actions">
-                      <a class="btn-minimal btn-minimal-primary" href="https://pujopurohit.vercel.app" target="_blank"
-                        rel="noopener">
-                        <span>Explore PujaGhar ↗</span>
-                      </a>
-                      <button class="btn-minimal btn-minimal-secondary" data-open-cockpit="pujaghar">
-                        <span>Case Study</span>
-                      </button>
-                      <a class="btn-minimal btn-minimal-ghost" href="https://github.com/krishnendu-developer05"
-                        target="_blank" rel="noopener">
-                        <span>Profile ↗</span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- PROJECT 04: StockRiskAgent -->
-          <article class="project-accordion-card" data-category="ai fintech">
-            <header class="project-acc-header" tabindex="0" role="button" aria-expanded="false">
-              <div class="project-acc-heading-row">
-                <h3 class="project-acc-title">StockRiskAgent</h3>
-                <span class="project-acc-toggle" aria-hidden="true">Details [+]</span>
-              </div>
-              <p class="project-acc-brief">
-                Autonomous TypeScript risk agent executing multi-step tool calling loops to assess market volatility,
-                beta, and downside Value-at-Risk (VaR).
-              </p>
-              <div class="project-acc-footer-row">
-                <div class="project-acc-tags-preview">
-                  <span class="acc-mini-chip">TypeScript</span>
-                  <span class="acc-mini-chip">Agentic Loop</span>
-                  <span class="acc-mini-chip">Market APIs</span>
-                </div>
-                <div class="project-acc-header-actions">
-                  <a class="btn-acc-live specular-button"
-                    href="https://github.com/krishnendu-developer05/stockriskagent" target="_blank" rel="noopener"
-                    onclick="event.stopPropagation()">
-                    <canvas class="specular-button__light" aria-hidden="true"></canvas>
-                    <span class="specular-button__label">
-                      <span class="live-dot" aria-hidden="true"></span>
-                      <span>Live Prototype</span>
-                      <span class="live-arrow" aria-hidden="true">↗</span>
-                    </span>
-                  </a>
-                </div>
-              </div>
-            </header>
-
-            <div class="project-acc-body">
-              <div class="project-acc-content">
-                <div class="project-acc-grid">
-                  <div>
-                    <div class="acc-label">Problem &amp; Solution</div>
-                    <p class="acc-text">
-                      Traders struggle to calculate cross-asset correlation risks and portfolio drawdown exposure during
-                      volatility spikes. StockRiskAgent decomposes risk queries, calls market tools, and produces
-                      structured risk reports.
-                    </p>
-                    <ul class="acc-feature-list">
-                      <li>Autonomous tool-calling loop: plan, fetch, compute, report.</li>
-                      <li>Parametric portfolio volatility, beta calculation, and 95% VaR modeling.</li>
-                      <li>Strict JSON schema constraints preventing agent calculation hallucinations.</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <div class="acc-label">Tech Stack</div>
-                    <div class="acc-tech-pills">
-                      <span class="tech-chip">TypeScript</span>
-                      <span class="tech-chip">Node.js</span>
-                      <span class="tech-chip">Agentic Loop</span>
-                      <span class="tech-chip">Market APIs</span>
-                    </div>
-
-                    <div class="acc-actions">
-                      <a class="btn-minimal btn-minimal-primary"
-                        href="https://github.com/krishnendu-developer05/stockriskagent" target="_blank" rel="noopener">
-                        <span>GitHub Code ↗</span>
-                      </a>
-                      <button class="btn-minimal btn-minimal-secondary" data-open-cockpit="stockriskagent">
-                        <span>Case Study</span>
-                      </button>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ============ PR EXPERIENCES & JOURNEY SECTION ============ -->
-    <section class="section" id="pr">
-      <div class="container">
-
-        <div class="section-head">
-          <div class="section-kicker">PR &amp; Community Outreach</div>
-          <h2 class="section-title">Leadership &amp; <span class="italic-serif text-emerald">PR Journey</span>.</h2>
-          <p class="section-subtitle">
-            Bridging technical system architecture with authentic human connection, developer outreach, and collegiate
-            leadership.
-          </p>
-        </div>
-
-        <!-- Split Showcase: Left Panels + Right Animated Image Slideshow Frame -->
-        <div class="pr-showcase-grid">
-
-          <!-- Left Column: Editorial About + Numbered Roles -->
-          <div class="pr-cards-col">
-
-            <!-- PR Philosophy Card -->
-            <div class="pr-panel-card">
-              <div class="pr-panel-kicker">PR PERSPECTIVE</div>
-              <h3 class="pr-panel-title">Connecting Engineers, Sponsors &amp; Communities.</h3>
-              <p class="pr-panel-text">
-                Software is ultimately designed for human beings. My journey across campus technical societies,
-                community outreach, and management teams gives me an instinct for user empathy, sponsor diplomacy, and
-                team alignment that pure syntax cannot provide alone.
-              </p>
-            </div>
-
-            <!-- PR Roles & Impact (AnimatedList Component Spec) -->
-            <div class="pr-panel-card animated-list-card" id="prRolesCard">
-              <div class="pr-panel-kicker">ROLES &amp; IMPACT</div>
-
-              <div class="animated-list theme-dark" data-animation="pop" id="prAnimatedList">
-
-                <!-- Item 01 -->
-                <div class="animated-list-item" data-index="0" tabindex="0" role="button"
-                  aria-label="IEI Students' Chapter of CSE — Academy of Technology">
-                  <div class="animated-list-row">
-                    <div class="animated-list-title">IEI Students' Chapter of CSE &mdash; AOT</div>
-                    <span class="animated-list-meta">PR Co-Lead</span>
-                  </div>
-                  <div class="animated-list-desc">Collegiate outreach, departmental event coordination &amp;
-                    registration drives</div>
-                </div>
-
-                <!-- Item 02 -->
-                <div class="animated-list-item" data-index="1" tabindex="0" role="button"
-                  aria-label="C0DE — Developers Community">
-                  <div class="animated-list-row">
-                    <div class="animated-list-title">C0DE &mdash; Developers Community</div>
-                    <span class="animated-list-meta">Outreach</span>
-                  </div>
-                  <div class="animated-list-desc">Developer relations, cross-campus engineering networking &amp; sponsor
-                    diplomacy</div>
-                </div>
-
-                <!-- Item 03 -->
-                <div class="animated-list-item" data-index="2" tabindex="0" role="button"
-                  aria-label="Algorand Blockchain Club | AOT">
-                  <div class="animated-list-row">
-                    <div class="animated-list-title">Algorand Blockchain Club | AOT</div>
-                    <span class="animated-list-meta">Core</span>
-                  </div>
-                  <div class="animated-list-desc">Web3 workshops, student developer sessions &amp; community management
-                  </div>
-                </div>
-
-                <!-- Item 04 -->
-                <div class="animated-list-item" data-index="3" tabindex="0" role="button"
-                  aria-label="Collegiate Public Relations &amp; Campaigns">
-                  <div class="animated-list-row">
-                    <div class="animated-list-title">Collegiate PR &amp; Media Drives</div>
-                    <span class="animated-list-meta">Active</span>
-                  </div>
-                  <div class="animated-list-desc">Departmental campaigns, promotional outreach &amp; team alignment
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Right Column: Framed Box Covering with Smooth Animated Image Crossfader -->
-          <div class="pr-visual-col">
-            <div class="pr-frame-card">
-
-              <!-- Minimal Animated Circular LinkedIn Connect Button -->
-              <a class="linkedin-circle-btn" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank"
-                rel="noopener" aria-label="Connect with Krishnendu Roy on LinkedIn">
-                <span class="circle-btn-ring" aria-hidden="true"></span>
-                <span class="circle-btn-icon">in</span>
-                <span class="circle-btn-text">CONNECT</span>
-              </a>
-
-              <!-- Smooth Animated Photo Box Covering the Frame -->
-              <div class="pr-slideshow-wrap" id="prSlideshow">
-
-                <!-- Slide 1: Kurta Heritage Door -->
-                <div class="pr-slide is-active" data-index="0">
-                  <picture>
-                    <source srcset="assets/pr-slide-1.webp" type="image/webp" />
-                    <img src="assets/pr-slide-1.jpg" alt="Krishnendu Roy — PR and Community Outreach" loading="lazy" />
-                  </picture>
-                </div>
-
-                <!-- Slide 2: White Shirt Architecture -->
-                <div class="pr-slide" data-index="1">
-                  <picture>
-                    <source srcset="assets/pr-slide-2.webp" type="image/webp" />
-                    <img src="assets/pr-slide-2.jpg" alt="Krishnendu Roy — Leadership and Public Relations"
-                      loading="lazy" />
-                  </picture>
-                </div>
-
-                <!-- Slide 3: Light Blue Kurta Victoria Memorial -->
-                <div class="pr-slide" data-index="2">
-                  <picture>
-                    <source srcset="assets/pr-slide-3.webp" type="image/webp" />
-                    <img src="assets/pr-slide-3.jpg" alt="Krishnendu Roy — Collegiate Outreach Lead" loading="lazy" />
-                  </picture>
-                </div>
-
-                <div class="pr-slide-overlay" aria-hidden="true"></div>
-
-                <!-- Slideshow Navigation Dots -->
-                <div class="pr-slide-dots" aria-label="Slideshow Controls">
-                  <button class="pr-dot is-active" data-slide="0" aria-label="Go to slide 1"></button>
-                  <button class="pr-dot" data-slide="1" aria-label="Go to slide 2"></button>
-                  <button class="pr-dot" data-slide="2" aria-label="Go to slide 3"></button>
-                </div>
-              </div>
-
-              <!-- Caption Metadata -->
-              <div class="pr-frame-meta">
-                <div>
-                  <div class="pr-meta-name">Krishnendu Roy</div>
-                  <div class="pr-meta-sub">PR Lead &amp; Outreach Specialist &middot; Kolkata, IN</div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ============ TECHNICAL SKILLS SECTION ============ -->
-    <section class="section" id="skills">
-      <div class="container">
-
-        <div class="section-head">
-          <h2 class="section-title">Verified Engineering <span class="italic-serif text-emerald">Stack</span>.</h2>
-        </div>
-
-        <!-- Verified Engineering Stack (BounceCards Interactive Deck) -->
-        <div class="bounce-cards-wrap" id="bounceCardsDeck" aria-label="Interactive Engineering Stack Cards">
-          <div class="bounce-cards-stage">
-
-            <!-- Card 01: Programming Languages -->
-            <div class="bounce-card" data-card-index="0" tabindex="0" role="region" aria-label="Programming Languages">
-              <div class="bounce-card-inner">
-                <div class="bounce-card-kicker">01 // LANGUAGES</div>
-                <h3 class="bounce-card-title">Programming Languages</h3>
-                <div class="bounce-card-pills">
-                  <span class="skill-pill">C</span>
-                  <span class="skill-pill">C++ (C++20)</span>
-                  <span class="skill-pill">JavaScript</span>
-                  <span class="skill-pill">TypeScript</span>
-                  <span class="skill-pill">Python</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card 02: Frontend Engineering -->
-            <div class="bounce-card" data-card-index="1" tabindex="0" role="region" aria-label="Frontend Engineering">
-              <div class="bounce-card-inner">
-                <div class="bounce-card-kicker">02 // FRONTEND</div>
-                <h3 class="bounce-card-title">Frontend Engineering</h3>
-                <div class="bounce-card-pills">
-                  <span class="skill-pill">React.js</span>
-                  <span class="skill-pill">Next.js (App Router)</span>
-                  <span class="skill-pill">HTML5</span>
-                  <span class="skill-pill">CSS3 &amp; Flex/Grid</span>
-                  <span class="skill-pill">Leaflet.js</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card 03: Backend & Databases -->
-            <div class="bounce-card" data-card-index="2" tabindex="0" role="region" aria-label="Backend and Databases">
-              <div class="bounce-card-inner">
-                <div class="bounce-card-kicker">03 // BACKEND &amp; DB</div>
-                <h3 class="bounce-card-title">Backend &amp; Databases</h3>
-                <div class="bounce-card-pills">
-                  <span class="skill-pill">Node.js</span>
-                  <span class="skill-pill">Express.js</span>
-                  <span class="skill-pill">REST APIs</span>
-                  <span class="skill-pill">PostgreSQL</span>
-                  <span class="skill-pill">MongoDB</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Card 04: AI & Developer Tools -->
-            <div class="bounce-card" data-card-index="3" tabindex="0" role="region" aria-label="AI and Developer Tools">
-              <div class="bounce-card-inner">
-                <div class="bounce-card-kicker">04 // AI &amp; TOOLING</div>
-                <h3 class="bounce-card-title">AI &amp; Developer Tools</h3>
-                <div class="bounce-card-pills">
-                  <span class="skill-pill">Agentic Workflows</span>
-                  <span class="skill-pill">Prompt Engineering</span>
-                  <span class="skill-pill">Git &amp; GitHub</span>
-                  <span class="skill-pill">Docker</span>
-                  <span class="skill-pill">Vercel &amp; Render</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <div class="bounce-dots-nav" id="bounceDotsNav" aria-label="Skill cards navigation">
-            <button type="button" class="bounce-dot is-active" data-card-dot="0"
-              aria-label="Programming Languages"></button>
-            <button type="button" class="bounce-dot" data-card-dot="1" aria-label="Frontend Engineering"></button>
-            <button type="button" class="bounce-dot" data-card-dot="2" aria-label="Backend and Databases"></button>
-            <button type="button" class="bounce-dot" data-card-dot="3" aria-label="AI and Developer Tools"></button>
-          </div>
-
-          <div class="bounce-cards-hint">
-            <span class="bounce-hint-text" id="bounceCardsHint">Swipe or tap cards to inspect</span>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ============ CONTACT SECTION ============ -->
-    <section class="section" id="contact">
-      <div class="container">
-
-        <div class="section-head">
-          <h2 class="section-title">Let's <span class="italic-serif text-emerald">Connect</span>.</h2>
-          <p class="section-subtitle">
-            Open for software engineering opportunities, internships, and high-impact project collaborations.
-          </p>
-        </div>
-
-        <div class="contact-card">
-          <div class="contact-channels">
-
-            <div class="channel-card">
-              <div class="channel-info">
-                <span class="channel-label">PHONE</span>
-                <a class="channel-val" href="tel:+916289433768">+91 6289433768</a>
-              </div>
-              <button class="channel-action-btn" data-copy="6289433768">Copy</button>
-            </div>
-
-            <div class="channel-card">
-              <div class="channel-info">
-                <span class="channel-label">EMAIL DIRECT</span>
-                <a class="channel-val" href="mailto:krishnenduroy607@gmail.com">krishnenduroy607@gmail.com</a>
-              </div>
-              <button class="channel-action-btn" data-copy="krishnenduroy607@gmail.com">Copy</button>
-            </div>
-
-            <div class="channel-card">
-              <div class="channel-info">
-                <span class="channel-label">GITHUB PROFILE</span>
-                <a class="channel-val" href="https://github.com/krishnendu-developer05" target="_blank"
-                  rel="noopener">krishnendu-developer05</a>
-              </div>
-              <a class="channel-action-btn" href="https://github.com/krishnendu-developer05" target="_blank"
-                rel="noopener">Visit ↗</a>
-            </div>
-
-            <div class="channel-card">
-              <div class="channel-info">
-                <span class="channel-label">LINKEDIN NETWORK</span>
-                <a class="channel-val" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank"
-                  rel="noopener">Krishnendu Roy</a>
-              </div>
-              <a class="channel-action-btn" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank"
-                rel="noopener">Connect ↗</a>
-            </div>
-
-          </div>
-
-          <!-- Functional Contact Form (Connected to Web3Forms for Instant Sub-Second Delivery) -->
-          <form class="contact-form" id="contactForm" action="https://api.web3forms.com/submit" method="POST"
-            novalidate>
-            <input type="hidden" name="access_key" id="web3FormsAccessKey"
-              value="367ee8bb-d5d8-45dc-bee3-c8f555124510" />
-            <input type="hidden" name="from_name" value="Portfolio Contact" />
-            <input type="hidden" name="subject" value="New Portfolio Message for Krishnendu Roy" />
-            <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
-
-            <div class="form-row">
-              <div class="form-group">
-                <label class="form-label" for="contactName">Your Name *</label>
-                <input class="form-input" type="text" id="contactName" name="name" placeholder="Alex Morgan" required
-                  minlength="2" />
-              </div>
-              <div class="form-group">
-                <label class="form-label" for="contactEmail">Your Email *</label>
-                <input class="form-input" type="email" id="contactEmail" name="email" placeholder="alex@company.com"
-                  required />
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactSubject">Subject *</label>
-              <input class="form-input" type="text" id="contactSubject" name="subject"
-                placeholder="Software Engineering Role / Collaboration" required minlength="3" />
-            </div>
-
-            <div class="form-group">
-              <label class="form-label" for="contactMessage">Message *</label>
-              <textarea class="form-textarea" id="contactMessage" name="message"
-                placeholder="Describe the engineering opportunity or project..." required minlength="10"></textarea>
-            </div>
-
-            <div class="form-feedback" id="formFeedback"></div>
-
-            <div class="contact-submit-wrap">
-              <button type="submit" class="specular-button specular-button-lg" id="submitFormBtn"
-                aria-label="Send Message to Krishnendu Roy">
-                <span class="specular-glow" aria-hidden="true"></span>
-                <span class="specular-content">
-                  <span class="specular-text">Send Message</span>
-                  <span class="specular-icon" aria-hidden="true">↗</span>
-                </span>
-              </button>
-              <button type="button" class="contact-copy-link" id="copyEmailBtn" data-copy="krishnenduroy607@gmail.com"
-                aria-label="Copy direct email address" title="Click to copy email">
-                <span>krishnenduroy607@gmail.com</span>
-              </button>
-            </div>
-          </form>
-        </div>
-
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ============ FOOTER (MATCHING USER REFERENCE DESIGN) ============ -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-
-        <div class="footer-col">
-          <div class="footer-col-title">Organised By</div>
-          <div class="footer-col-text">Krishnendu Roy</div>
-          <div class="footer-col-text">Academy of Technology, Kolkata</div>
-          <div class="footer-col-text">B.Tech CSE (2025 – 2029)</div>
-        </div>
-
-        <div class="footer-col">
-          <div class="footer-col-title">Contacts</div>
-          <div class="footer-col-text">
-            Phone: <a class="footer-link" href="tel:+916289433768">6289433768</a>
-          </div>
-          <div class="footer-col-text">
-            Email: <a class="footer-link" href="mailto:krishnenduroy607@gmail.com">krishnenduroy607@gmail.com</a>
-          </div>
-          <div class="footer-col-text">Location: Kolkata, WB, India</div>
-        </div>
-
-        <div class="footer-col">
-          <div class="footer-col-title">Socials</div>
-          <a class="footer-link footer-social-link" href="https://github.com/krishnendu-developer05" target="_blank"
-            rel="noopener">GitHub</a>
-          <a class="footer-link footer-social-link" href="https://www.linkedin.com/in/krishnendu-roy-975970386"
-            target="_blank" rel="noopener">LinkedIn</a>
-          <a class="footer-link footer-social-link" href="https://x.com/Krishnendu41968" target="_blank"
-            rel="noopener">Twitter / X</a>
-        </div>
-
-        <div class="footer-col">
-          <div class="footer-col-title">Shipped Projects</div>
-          <a class="footer-link footer-social-link" href="https://rapidcare-4gzf.onrender.com/choose_User/"
-            target="_blank" rel="noopener">RapidCare (Live)</a>
-          <a class="footer-link footer-social-link" href="https://muleshield-sooty.vercel.app" target="_blank"
-            rel="noopener">MuleShield (Prototype)</a>
-          <a class="footer-link footer-social-link" href="https://pujopurohit.vercel.app" target="_blank"
-            rel="noopener">PujaGhar (Live)</a>
-          <a class="footer-link footer-social-link" href="https://github.com/krishnendu-developer05/stockriskagent"
-            target="_blank" rel="noopener">StockRiskAgent (TS Engine)</a>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <div>&copy; 2026 Krishnendu Roy. All rights reserved.</div>
+<script>try{if(localStorage.getItem("motion")==="off")document.documentElement.classList.add("still")}catch(e){}</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/gloock@6/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@6/index.css"><link rel="stylesheet" href="css/base.css">
+<style>
+:root{--bg:#ffb27a;--ink:#101a33;--acc:#e0322f;--btnk:#fff;--body:"Figtree Variable",system-ui,sans-serif;--disp:"Gloock",Georgia,serif;--ls:-.015em;--card:#fff;--fk:#101a33;--line:#101a3355;--br:99px;--br2:16px;--cr:99px;--dot:50%;--sheet:#fff;--sheetk:#101a33;--dbg:#fffaf0;--dk:#101a33;--dacc:#b3221f}
+.nav.s{background:#fff;box-shadow:0 2px 20px #0002;color:#101a33}body.n .nav:not(.s){color:#fff}
+#scene{position:fixed;inset:0;z-index:-1;overflow:hidden}#scene svg{position:absolute;left:0;bottom:0;width:100%;height:100%;overflow:visible}#stars{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+#sun,#moon{position:absolute;left:0;top:0;width:clamp(90px,11vw,170px);aspect-ratio:1;border-radius:50%;will-change:transform}#sun{background:#fff3c4;box-shadow:0 0 60px 20px #ffe08a,0 0 200px 90px #ffb84daa}#moon{background:#f4f1ff;box-shadow:0 0 70px 10px #cdd3ff88;opacity:0}
+.cl{position:absolute;left:0;width:340px;height:60px;border-radius:99px;background:#fff;opacity:.85;animation:cl var(--t) linear infinite}.cl::before,.cl::after{content:"";position:absolute;background:#fff;border-radius:50%;width:130px;height:130px;left:60px;bottom:8px}.cl::after{width:170px;height:170px;left:140px;bottom:-4px}.cl::after{clip-path:inset(0 0 12px)}.cl.b{scale:.6;animation-delay:-40s}.cl.c{scale:.42;animation-delay:-95s;opacity:.65}@keyframes cl{from{translate:-420px 0}to{translate:calc(100vw + 420px) 0}}
+#hero{min-height:100svh;position:relative;overflow:clip;display:grid;align-items:center;padding:96px 0 40px}#hero .t{max-width:min(660px,56vw)}h1{font-size:clamp(42px,6vw,92px);color:#101a33}#hero .btn:not(.p){background:#fff;border-color:#fff}#hero p{margin-top:20px;max-width:46ch;font-size:19px;font-weight:500}
+#me{position:absolute;right:clamp(0px,6vw,120px);bottom:-6px;height:min(82svh,820px);width:auto;max-width:none;will-change:transform;filter:drop-shadow(0 18px 40px #0005)}
+@media(max-width:940px){#hero{align-items:start;min-height:max(100svh,900px)}#hero .t{max-width:none}#me{height:min(46svh,430px);right:50%;translate:50% 0}}
+.fl{display:flex;justify-content:space-between;position:relative;height:110px;margin:0 -2vw}.fl i{width:5.6%;height:62px;background:var(--c);transform-origin:50% 0;margin-top:var(--y);animation:fl 2.6s ease-in-out calc(var(--i)*-.31s) infinite;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,75% 88%,62% 100%,50% 88%,38% 100%,25% 88%,12% 100%,0 88%)}@keyframes fl{0%,100%{transform:skewX(-7deg) rotate(3deg)}50%{transform:skewX(8deg) rotate(-4deg) scaleY(.93)}}
+#contact{padding:16vh 0 8vh;color:#fff}#contact .pan{color:#101a33}#contact .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,60px);align-items:start}@media(max-width:800px){#contact .g{grid-template-columns:minmax(0,1fr)}}#contact .ch li{background:#e9f0ff}#contact input,#contact textarea{background:#f6f8ff}
+footer{background:#0a1130;color:#fff;padding:56px 0 28px}
+#alt{position:fixed;right:16px;top:50%;translate:0 -50%;height:46vh;width:8px;border-radius:9px;background:#fff9;z-index:10}#alt i{position:absolute;inset:auto 0 0;height:100%;transform-origin:0 100%;background:linear-gradient(0deg,#1769d2,#118a55,#ffc21c,#e0322f);border-radius:9px}#alt b{position:absolute;right:16px;bottom:0;translate:0 50%;background:#101a33;color:#fff;font:600 14px var(--body);padding:4px 10px;border-radius:99px;white-space:nowrap}@media(max-width:1340px){#alt{display:none}}
+.pg{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(20px,5vw,70px);align-items:start}.pg .lead{font-size:clamp(20px,2vw,28px);line-height:1.35}.pg h3{font-size:clamp(24px,2.2vw,32px);margin-bottom:10px}@media(max-width:800px){.pg{grid-template-columns:minmax(0,1fr)}}.cg{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,70px);align-items:start}@media(max-width:800px){.cg{grid-template-columns:minmax(0,1fr)}}
+#me{height:min(76svh,700px)}@media(max-width:940px){#me{height:min(44svh,390px)}}
+h2.h{background:#fff;color:#101a33;display:table;padding:.14em .4em .2em;border-radius:20px;font-size:clamp(38px,5.2vw,76px)}
+#projects{padding:7vh 0 9vh}#projects .btn.pause{background:#fff}.rope{margin-top:10px;padding-bottom:8px}.rope::before{content:"";position:absolute;left:0;right:0;top:46px;height:5px;background:#101a33;z-index:1}.rope .track{padding-top:32px}
+.cab{width:clamp(290px,25vw,350px);margin-right:64px;padding-top:92px;position:relative;transform-origin:50% 14px;animation:sw2 3.6s ease-in-out infinite}.cab:nth-child(2n){animation-delay:-1.7s}@keyframes sw2{0%,100%{rotate:-1.6deg}50%{rotate:1.6deg}}
+.cab::before{content:"";position:absolute;top:4px;left:calc(50% - 26px);width:52px;height:20px;border-radius:10px;background:#101a33;z-index:2}.cab::after{content:"";position:absolute;top:20px;left:calc(50% - 4px);width:8px;height:76px;background:#101a33}
+.cab>div{background:var(--c);color:var(--k);border-radius:34px 34px 26px 26px;padding:0 0 22px;border:5px solid #101a33;overflow:hidden}.cab h3{font-size:31px;background:#fff;color:#101a33;margin:18px 16px 16px;padding:28px 16px 24px;border-radius:18px;text-align:center}.cab p{font-size:18px;line-height:1.35;font-weight:600;padding:0 20px;min-height:3.9em}.cab .chips{padding:12px 20px 0}.cab .acts{padding:0 20px;margin-top:18px}.cab .btn{border-color:var(--k)}.cab .btn.p{background:var(--k);color:var(--c);border-color:var(--k)}
+#pr{padding:8vh 0 7vh}.pan{background:#fff;color:#101a33;border-radius:26px;padding:clamp(22px,4vw,52px);box-shadow:0 30px 80px #0003}#contact .ch li{background:#e9f0ff}#contact input,#contact textarea{background:#f6f8ff}.pan h2.h{padding:0;background:none}.pan h2.h+.pg{margin-top:22px}
+#skills{height:330vh;position:relative}#skills .st{position:sticky;top:0;height:100vh;height:100svh;overflow:clip}#skills video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;clip-path:polygon(50% 24%,62% 46%,70% 40%,88% 82%,12% 82%,30% 48%,38% 54%,44% 38%)}#skills h2{position:absolute;left:50%;top:92px;translate:-50% 0;white-space:nowrap;z-index:3}
+.pk{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:repeat(4,1fr);height:66%;align-items:end}.pk>div{background:var(--c);color:var(--k);height:calc(78% + var(--s)*7%);margin:0 -1.3vw;clip-path:polygon(50% 0,62% 13%,68% 11%,100% 46%,100% 100%,0 100%,0 46%,30% 14%,38% 17%);padding:clamp(130px,25vh,210px) clamp(26px,3vw,60px) 26px;transform:translateY(105%);will-change:transform;position:relative}.pk>div::before{content:"";position:absolute;inset:0 0 auto;height:19%;background:#fff;clip-path:polygon(50% 0,62% 68%,68% 58%,74% 92%,64% 80%,58% 100%,50% 76%,42% 100%,35% 78%,26% 96%,30% 74%,38% 90%)}.pk>div:first-child{margin-left:0}.pk>div:last-child{margin-right:0}.pk h3{font-size:clamp(19px,1.7vw,26px);text-align:center;margin-bottom:14px}.pk .chips{justify-content:center}.pk li{font-weight:600;scale:0;transition:scale .45s cubic-bezier(.34,1.8,.5,1);background:#ffffff2e}.pk li.on{scale:1}
+@media(max-width:820px){#skills h2{white-space:normal;width:92%;text-align:center;top:78px;font-size:30px}.pk{grid-template-columns:1fr 1fr;height:80%;row-gap:0;margin:0}.pk>div{height:100%;padding:36% 22px 8px;margin:0 -10px}.pk>div:nth-child(n+3){margin-top:-14%}.pk .chips li{font-size:13px;padding:2px 8px}.pk h3{font-size:18px;margin-bottom:8px}}
+html.still{#skills{height:auto}#skills .st{position:relative}#skills video{clip-path:none}.pk>div{transform:none!important}.pk li{scale:1}}
+
+/* ===== soft joins between sections ===== */
+.cb{position:absolute;left:0;right:0;height:200px;z-index:5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' width='1200' height='200'%3E%3Cg fill='%23d3e6fb'%3E%3Crect y='78.0' width='1200' height='44'/%3E%3Ccircle cx='-1200' cy='88' r='64'/%3E%3Ccircle cx='0' cy='88' r='64'/%3E%3Ccircle cx='1200' cy='88' r='64'/%3E%3Ccircle cx='-1200' cy='114' r='50'/%3E%3Ccircle cx='0' cy='114' r='50'/%3E%3Ccircle cx='1200' cy='114' r='50'/%3E%3Ccircle cx='-1116' cy='88' r='68'/%3E%3Ccircle cx='84' cy='88' r='68'/%3E%3Ccircle cx='1284' cy='88' r='68'/%3E%3Ccircle cx='-1116' cy='114' r='67'/%3E%3Ccircle cx='84' cy='114' r='67'/%3E%3Ccircle cx='1284' cy='114' r='67'/%3E%3Ccircle cx='-1022' cy='88' r='50'/%3E%3Ccircle cx='178' cy='88' r='50'/%3E%3Ccircle cx='1378' cy='88' r='50'/%3E%3Ccircle cx='-1022' cy='114' r='50'/%3E%3Ccircle cx='178' cy='114' r='50'/%3E%3Ccircle cx='1378' cy='114' r='50'/%3E%3Ccircle cx='-944' cy='88' r='55'/%3E%3Ccircle cx='256' cy='88' r='55'/%3E%3Ccircle cx='1456' cy='88' r='55'/%3E%3Ccircle cx='-944' cy='114' r='43'/%3E%3Ccircle cx='256' cy='114' r='43'/%3E%3Ccircle cx='1456' cy='114' r='43'/%3E%3Ccircle cx='-872' cy='88' r='47'/%3E%3Ccircle cx='328' cy='88' r='47'/%3E%3Ccircle cx='1528' cy='88' r='47'/%3E%3Ccircle cx='-872' cy='114' r='48'/%3E%3Ccircle cx='328' cy='114' r='48'/%3E%3Ccircle cx='1528' cy='114' r='48'/%3E%3Ccircle cx='-809' cy='88' r='72'/%3E%3Ccircle cx='391' cy='88' r='72'/%3E%3Ccircle cx='1591' cy='88' r='72'/%3E%3Ccircle cx='-809' cy='114' r='77'/%3E%3Ccircle cx='391' cy='114' r='77'/%3E%3Ccircle cx='1591' cy='114' r='77'/%3E%3Ccircle cx='-743' cy='88' r='44'/%3E%3Ccircle cx='457' cy='88' r='44'/%3E%3Ccircle cx='1657' cy='88' r='44'/%3E%3Ccircle cx='-743' cy='114' r='64'/%3E%3Ccircle cx='457' cy='114' r='64'/%3E%3Ccircle cx='1657' cy='114' r='64'/%3E%3Ccircle cx='-688' cy='88' r='46'/%3E%3Ccircle cx='512' cy='88' r='46'/%3E%3Ccircle cx='1712' cy='88' r='46'/%3E%3Ccircle cx='-688' cy='114' r='58'/%3E%3Ccircle cx='512' cy='114' r='58'/%3E%3Ccircle cx='1712' cy='114' r='58'/%3E%3Ccircle cx='-612' cy='88' r='53'/%3E%3Ccircle cx='588' cy='88' r='53'/%3E%3Ccircle cx='1788' cy='88' r='53'/%3E%3Ccircle cx='-612' cy='114' r='54'/%3E%3Ccircle cx='588' cy='114' r='54'/%3E%3Ccircle cx='1788' cy='114' r='54'/%3E%3Ccircle cx='-525' cy='88' r='66'/%3E%3Ccircle cx='675' cy='88' r='66'/%3E%3Ccircle cx='1875' cy='88' r='66'/%3E%3Ccircle cx='-525' cy='114' r='45'/%3E%3Ccircle cx='675' cy='114' r='45'/%3E%3Ccircle cx='1875' cy='114' r='45'/%3E%3Ccircle cx='-441' cy='88' r='57'/%3E%3Ccircle cx='759' cy='88' r='57'/%3E%3Ccircle cx='1959' cy='88' r='57'/%3E%3Ccircle cx='-441' cy='114' r='53'/%3E%3Ccircle cx='759' cy='114' r='53'/%3E%3Ccircle cx='1959' cy='114' r='53'/%3E%3Ccircle cx='-348' cy='88' r='65'/%3E%3Ccircle cx='852' cy='88' r='65'/%3E%3Ccircle cx='2052' cy='88' r='65'/%3E%3Ccircle cx='-348' cy='114' r='57'/%3E%3Ccircle cx='852' cy='114' r='57'/%3E%3Ccircle cx='2052' cy='114' r='57'/%3E%3Ccircle cx='-288' cy='88' r='61'/%3E%3Ccircle cx='912' cy='88' r='61'/%3E%3Ccircle cx='2112' cy='88' r='61'/%3E%3Ccircle cx='-288' cy='114' r='42'/%3E%3Ccircle cx='912' cy='114' r='42'/%3E%3Ccircle cx='2112' cy='114' r='42'/%3E%3Ccircle cx='-212' cy='88' r='52'/%3E%3Ccircle cx='988' cy='88' r='52'/%3E%3Ccircle cx='2188' cy='88' r='52'/%3E%3Ccircle cx='-212' cy='114' r='40'/%3E%3Ccircle cx='988' cy='114' r='40'/%3E%3Ccircle cx='2188' cy='114' r='40'/%3E%3Ccircle cx='-122' cy='88' r='66'/%3E%3Ccircle cx='1078' cy='88' r='66'/%3E%3Ccircle cx='2278' cy='88' r='66'/%3E%3Ccircle cx='-122' cy='114' r='43'/%3E%3Ccircle cx='1078' cy='114' r='43'/%3E%3Ccircle cx='2278' cy='114' r='43'/%3E%3Ccircle cx='-28' cy='88' r='64'/%3E%3Ccircle cx='1172' cy='88' r='64'/%3E%3Ccircle cx='2372' cy='88' r='64'/%3E%3Ccircle cx='-28' cy='114' r='71'/%3E%3Ccircle cx='1172' cy='114' r='71'/%3E%3Ccircle cx='2372' cy='114' r='71'/%3E%3C/g%3E%3C/svg%3E") 300px 0/1200px 200px repeat-x}.cb::before{content:"";position:absolute;inset:0;z-index:-1;translate:0 12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 200' width='1200' height='200'%3E%3Cg fill='%23ffffff'%3E%3Crect y='78.0' width='1200' height='44'/%3E%3Ccircle cx='-1200' cy='88' r='41'/%3E%3Ccircle cx='0' cy='88' r='41'/%3E%3Ccircle cx='1200' cy='88' r='41'/%3E%3Ccircle cx='-1200' cy='114' r='40'/%3E%3Ccircle cx='0' cy='114' r='40'/%3E%3Ccircle cx='1200' cy='114' r='40'/%3E%3Ccircle cx='-1130' cy='88' r='56'/%3E%3Ccircle cx='70' cy='88' r='56'/%3E%3Ccircle cx='1270' cy='88' r='56'/%3E%3Ccircle cx='-1130' cy='114' r='49'/%3E%3Ccircle cx='70' cy='114' r='49'/%3E%3Ccircle cx='1270' cy='114' r='49'/%3E%3Ccircle cx='-1038' cy='88' r='51'/%3E%3Ccircle cx='162' cy='88' r='51'/%3E%3Ccircle cx='1362' cy='88' r='51'/%3E%3Ccircle cx='-1038' cy='114' r='60'/%3E%3Ccircle cx='162' cy='114' r='60'/%3E%3Ccircle cx='1362' cy='114' r='60'/%3E%3Ccircle cx='-949' cy='88' r='51'/%3E%3Ccircle cx='251' cy='88' r='51'/%3E%3Ccircle cx='1451' cy='88' r='51'/%3E%3Ccircle cx='-949' cy='114' r='49'/%3E%3Ccircle cx='251' cy='114' r='49'/%3E%3Ccircle cx='1451' cy='114' r='49'/%3E%3Ccircle cx='-886' cy='88' r='46'/%3E%3Ccircle cx='314' cy='88' r='46'/%3E%3Ccircle cx='1514' cy='88' r='46'/%3E%3Ccircle cx='-886' cy='114' r='54'/%3E%3Ccircle cx='314' cy='114' r='54'/%3E%3Ccircle cx='1514' cy='114' r='54'/%3E%3Ccircle cx='-808' cy='88' r='61'/%3E%3Ccircle cx='392' cy='88' r='61'/%3E%3Ccircle cx='1592' cy='88' r='61'/%3E%3Ccircle cx='-808' cy='114' r='38'/%3E%3Ccircle cx='392' cy='114' r='38'/%3E%3Ccircle cx='1592' cy='114' r='38'/%3E%3Ccircle cx='-715' cy='88' r='41'/%3E%3Ccircle cx='485' cy='88' r='41'/%3E%3Ccircle cx='1685' cy='88' r='41'/%3E%3Ccircle cx='-715' cy='114' r='54'/%3E%3Ccircle cx='485' cy='114' r='54'/%3E%3Ccircle cx='1685' cy='114' r='54'/%3E%3Ccircle cx='-630' cy='88' r='38'/%3E%3Ccircle cx='570' cy='88' r='38'/%3E%3Ccircle cx='1770' cy='88' r='38'/%3E%3Ccircle cx='-630' cy='114' r='61'/%3E%3Ccircle cx='570' cy='114' r='61'/%3E%3Ccircle cx='1770' cy='114' r='61'/%3E%3Ccircle cx='-535' cy='88' r='63'/%3E%3Ccircle cx='665' cy='88' r='63'/%3E%3Ccircle cx='1865' cy='88' r='63'/%3E%3Ccircle cx='-535' cy='114' r='50'/%3E%3Ccircle cx='665' cy='114' r='50'/%3E%3Ccircle cx='1865' cy='114' r='50'/%3E%3Ccircle cx='-443' cy='88' r='46'/%3E%3Ccircle cx='757' cy='88' r='46'/%3E%3Ccircle cx='1957' cy='88' r='46'/%3E%3Ccircle cx='-443' cy='114' r='57'/%3E%3Ccircle cx='757' cy='114' r='57'/%3E%3Ccircle cx='1957' cy='114' r='57'/%3E%3Ccircle cx='-384' cy='88' r='34'/%3E%3Ccircle cx='816' cy='88' r='34'/%3E%3Ccircle cx='2016' cy='88' r='34'/%3E%3Ccircle cx='-384' cy='114' r='55'/%3E%3Ccircle cx='816' cy='114' r='55'/%3E%3Ccircle cx='2016' cy='114' r='55'/%3E%3Ccircle cx='-291' cy='88' r='58'/%3E%3Ccircle cx='909' cy='88' r='58'/%3E%3Ccircle cx='2109' cy='88' r='58'/%3E%3Ccircle cx='-291' cy='114' r='36'/%3E%3Ccircle cx='909' cy='114' r='36'/%3E%3Ccircle cx='2109' cy='114' r='36'/%3E%3Ccircle cx='-236' cy='88' r='39'/%3E%3Ccircle cx='964' cy='88' r='39'/%3E%3Ccircle cx='2164' cy='88' r='39'/%3E%3Ccircle cx='-236' cy='114' r='58'/%3E%3Ccircle cx='964' cy='114' r='58'/%3E%3Ccircle cx='2164' cy='114' r='58'/%3E%3Ccircle cx='-151' cy='88' r='64'/%3E%3Ccircle cx='1049' cy='88' r='64'/%3E%3Ccircle cx='2249' cy='88' r='64'/%3E%3Ccircle cx='-151' cy='114' r='52'/%3E%3Ccircle cx='1049' cy='114' r='52'/%3E%3Ccircle cx='2249' cy='114' r='52'/%3E%3Ccircle cx='-80' cy='88' r='35'/%3E%3Ccircle cx='1120' cy='88' r='35'/%3E%3Ccircle cx='2320' cy='88' r='35'/%3E%3Ccircle cx='-80' cy='114' r='43'/%3E%3Ccircle cx='1120' cy='114' r='43'/%3E%3Ccircle cx='2320' cy='114' r='43'/%3E%3C/g%3E%3C/svg%3E") 0 0/1200px 200px repeat-x}
+.jr>.cb.a{top:-100px}.jr>.cb.z{bottom:-100px}#hero .cb{bottom:-120px}
+.pn{position:absolute;left:0;right:0;height:130px;pointer-events:none;z-index:5}#contact{position:relative}#contact .pn{bottom:calc(100% - 1px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 130' width='1400' height='130'%3E%3Cpath fill='%23161a46' d='M-1429 130L-1400 50L-1371 130ZM-29 130L0 50L29 130ZM1371 130L1400 50L1429 130ZM-1408 130L-1367 15L-1326 130ZM-8 130L33 15L74 130ZM1392 130L1433 15L1474 130ZM-1384 130L-1345 23L-1306 130ZM16 130L55 23L94 130ZM1416 130L1455 23L1494 130ZM-1335 130L-1316 76L-1297 130ZM65 130L84 76L103 130ZM1465 130L1484 76L1503 130ZM-1311 130L-1289 68L-1267 130ZM89 130L111 68L133 130ZM1489 130L1511 68L1533 130ZM-1295 130L-1256 22L-1217 130ZM105 130L144 22L183 130ZM1505 130L1544 22L1583 130ZM-1262 130L-1227 34L-1192 130ZM138 130L173 34L208 130ZM1538 130L1573 34L1608 130ZM-1210 130L-1188 69L-1166 130ZM190 130L212 69L234 130ZM1590 130L1612 69L1634 130ZM-1176 130L-1148 51L-1120 130ZM224 130L252 51L280 130ZM1624 130L1652 51L1680 130ZM-1153 130L-1126 55L-1099 130ZM247 130L274 55L301 130ZM1647 130L1674 55L1701 130ZM-1121 130L-1091 47L-1061 130ZM279 130L309 47L339 130ZM1679 130L1709 47L1739 130ZM-1099 130L-1064 33L-1029 130ZM301 130L336 33L371 130ZM1701 130L1736 33L1771 130ZM-1058 130L-1037 73L-1016 130ZM342 130L363 73L384 130ZM1742 130L1763 73L1784 130ZM-1048 130L-1011 26L-974 130ZM352 130L389 26L426 130ZM1752 130L1789 26L1826 130ZM-1008 130L-985 66L-962 130ZM392 130L415 66L438 130ZM1792 130L1815 66L1838 130ZM-980 130L-963 82L-946 130ZM420 130L437 82L454 130ZM1820 130L1837 82L1854 130ZM-962 130L-935 55L-908 130ZM438 130L465 55L492 130ZM1838 130L1865 55L1892 130ZM-933 130L-908 61L-883 130ZM467 130L492 61L517 130ZM1867 130L1892 61L1917 130ZM-909 130L-877 42L-845 130ZM491 130L523 42L555 130ZM1891 130L1923 42L1955 130ZM-891 130L-849 13L-807 130ZM509 130L551 13L593 130ZM1909 130L1951 13L1993 130ZM-833 130L-806 56L-779 130ZM567 130L594 56L621 130ZM1967 130L1994 56L2021 130ZM-805 130L-779 57L-753 130ZM595 130L621 57L647 130ZM1995 130L2021 57L2047 130ZM-776 130L-745 44L-714 130ZM624 130L655 44L686 130ZM2024 130L2055 44L2086 130ZM-757 130L-723 36L-689 130ZM643 130L677 36L711 130ZM2043 130L2077 36L2111 130ZM-713 130L-688 61L-663 130ZM687 130L712 61L737 130ZM2087 130L2112 61L2137 130ZM-691 130L-662 49L-633 130ZM709 130L738 49L767 130ZM2109 130L2138 49L2167 130ZM-670 130L-638 40L-606 130ZM730 130L762 40L794 130ZM2130 130L2162 40L2194 130ZM-624 130L-607 82L-590 130ZM776 130L793 82L810 130ZM2176 130L2193 82L2210 130ZM-599 130L-566 39L-533 130ZM801 130L834 39L867 130ZM2201 130L2234 39L2267 130ZM-573 130L-542 43L-511 130ZM827 130L858 43L889 130ZM2227 130L2258 43L2289 130ZM-540 130L-509 43L-478 130ZM860 130L891 43L922 130ZM2260 130L2291 43L2322 130ZM-504 130L-472 42L-440 130ZM896 130L928 42L960 130ZM2296 130L2328 42L2360 130ZM-484 130L-445 21L-406 130ZM916 130L955 21L994 130ZM2316 130L2355 21L2394 130ZM-433 130L-408 60L-383 130ZM967 130L992 60L1017 130ZM2367 130L2392 60L2417 130ZM-414 130L-385 50L-356 130ZM986 130L1015 50L1044 130ZM2386 130L2415 50L2444 130ZM-396 130L-363 37L-330 130ZM1004 130L1037 37L1070 130ZM2404 130L2437 37L2470 130ZM-347 130L-329 80L-311 130ZM1053 130L1071 80L1089 130ZM2453 130L2471 80L2489 130ZM-326 130L-290 29L-254 130ZM1074 130L1110 29L1146 130ZM2474 130L2510 29L2546 130ZM-292 130L-257 34L-222 130ZM1108 130L1143 34L1178 130ZM2508 130L2543 34L2578 130ZM-235 130L-217 81L-199 130ZM1165 130L1183 81L1201 130ZM2565 130L2583 81L2601 130ZM-200 130L-181 77L-162 130ZM1200 130L1219 77L1238 130ZM2600 130L2619 77L2638 130ZM-163 130L-137 59L-111 130ZM1237 130L1263 59L1289 130ZM2637 130L2663 59L2689 130ZM-122 130L-96 57L-70 130ZM1278 130L1304 57L1330 130ZM2678 130L2704 57L2730 130ZM-99 130L-71 51L-43 130ZM1301 130L1329 51L1357 130ZM2701 130L2729 51L2757 130ZM-68 130L-35 38L-2 130ZM1332 130L1365 38L1398 130ZM2732 130L2765 38L2798 130ZM0 130V104H1400V130Z'/%3E%3C/svg%3E") 50% 100%/1400px 130px repeat-x}#contact::before{content:"";position:absolute;inset:0 0 auto;height:min(100%,max(75vh,560px));background:linear-gradient(#161a46,#161a46d9 45%,#161a4600);z-index:-1}footer{position:relative}footer .pn{bottom:calc(100% - 1px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1400 130' width='1400' height='130'%3E%3Cpath fill='%230a1130' d='M-1439 130L-1400 22L-1361 130ZM-39 130L0 22L39 130ZM1361 130L1400 22L1439 130ZM-1411 130L-1370 15L-1329 130ZM-11 130L30 15L71 130ZM1389 130L1430 15L1471 130ZM-1360 130L-1327 38L-1294 130ZM40 130L73 38L106 130ZM1440 130L1473 38L1506 130ZM-1336 130L-1301 34L-1266 130ZM64 130L99 34L134 130ZM1464 130L1499 34L1534 130ZM-1313 130L-1279 35L-1245 130ZM87 130L121 35L155 130ZM1487 130L1521 35L1555 130ZM-1272 130L-1242 47L-1212 130ZM128 130L158 47L188 130ZM1528 130L1558 47L1588 130ZM-1238 130L-1200 24L-1162 130ZM162 130L200 24L238 130ZM1562 130L1600 24L1638 130ZM-1184 130L-1156 53L-1128 130ZM216 130L244 53L272 130ZM1616 130L1644 53L1672 130ZM-1134 130L-1117 82L-1100 130ZM266 130L283 82L300 130ZM1666 130L1683 82L1700 130ZM-1098 130L-1074 64L-1050 130ZM302 130L326 64L350 130ZM1702 130L1726 64L1750 130ZM-1072 130L-1038 35L-1004 130ZM328 130L362 35L396 130ZM1728 130L1762 35L1796 130ZM-1044 130L-1011 39L-978 130ZM356 130L389 39L422 130ZM1756 130L1789 39L1822 130ZM-1003 130L-983 75L-963 130ZM397 130L417 75L437 130ZM1797 130L1817 75L1837 130ZM-969 130L-943 57L-917 130ZM431 130L457 57L483 130ZM1831 130L1857 57L1883 130ZM-960 130L-919 17L-878 130ZM440 130L481 17L522 130ZM1840 130L1881 17L1922 130ZM-909 130L-876 39L-843 130ZM491 130L524 39L557 130ZM1891 130L1924 39L1957 130ZM-869 130L-833 31L-797 130ZM531 130L567 31L603 130ZM1931 130L1967 31L2003 130ZM-827 130L-809 80L-791 130ZM573 130L591 80L609 130ZM1973 130L1991 80L2009 130ZM-827 130L-786 17L-745 130ZM573 130L614 17L655 130ZM1973 130L2014 17L2055 130ZM-778 130L-757 71L-736 130ZM622 130L643 71L664 130ZM2022 130L2043 71L2064 130ZM-759 130L-722 26L-685 130ZM641 130L678 26L715 130ZM2041 130L2078 26L2115 130ZM-734 130L-697 28L-660 130ZM666 130L703 28L740 130ZM2066 130L2103 28L2140 130ZM-713 130L-671 13L-629 130ZM687 130L729 13L771 130ZM2087 130L2129 13L2171 130ZM-663 130L-639 62L-615 130ZM737 130L761 62L785 130ZM2137 130L2161 62L2185 130ZM-614 130L-595 76L-576 130ZM786 130L805 76L824 130ZM2186 130L2205 76L2224 130ZM-581 130L-556 61L-531 130ZM819 130L844 61L869 130ZM2219 130L2244 61L2269 130ZM-539 130L-518 72L-497 130ZM861 130L882 72L903 130ZM2261 130L2282 72L2303 130ZM-520 130L-484 29L-448 130ZM880 130L916 29L952 130ZM2280 130L2316 29L2352 130ZM-480 130L-441 22L-402 130ZM920 130L959 22L998 130ZM2320 130L2359 22L2398 130ZM-439 130L-404 33L-369 130ZM961 130L996 33L1031 130ZM2361 130L2396 33L2431 130ZM-383 130L-365 79L-347 130ZM1017 130L1035 79L1053 130ZM2417 130L2435 79L2453 130ZM-344 130L-323 72L-302 130ZM1056 130L1077 72L1098 130ZM2456 130L2477 72L2498 130ZM-324 130L-295 49L-266 130ZM1076 130L1105 49L1134 130ZM2476 130L2505 49L2534 130ZM-296 130L-262 36L-228 130ZM1104 130L1138 36L1172 130ZM2504 130L2538 36L2572 130ZM-253 130L-218 33L-183 130ZM1147 130L1182 33L1217 130ZM2547 130L2582 33L2617 130ZM-206 130L-175 43L-144 130ZM1194 130L1225 43L1256 130ZM2594 130L2625 43L2656 130ZM-179 130L-150 50L-121 130ZM1221 130L1250 50L1279 130ZM2621 130L2650 50L2679 130ZM-153 130L-121 40L-89 130ZM1247 130L1279 40L1311 130ZM2647 130L2679 40L2711 130ZM-122 130L-88 35L-54 130ZM1278 130L1312 35L1346 130ZM2678 130L2712 35L2746 130ZM-90 130L-50 18L-10 130ZM1310 130L1350 18L1390 130ZM2710 130L2750 18L2790 130ZM-41 130L-23 79L-5 130ZM1359 130L1377 79L1395 130ZM2759 130L2777 79L2795 130ZM0 130V104H1400V130Z'/%3E%3C/svg%3E") 50% 100%/1400px 130px repeat-x}#contact{padding-bottom:190px!important}
+.jr .bar{left:50%;right:auto;translate:-50% 0;bottom:18px;width:min(520px,calc(100% - 36px));height:8px;border-radius:9px;background:#ffffff70;overflow:hidden}
+#pr{padding-bottom:calc(8vh + 90px)!important}@media(max-width:820px),(max-height:520px){.cb{height:120px;background-size:720px 120px}.cb::before{background-size:720px 120px;translate:0 8px}.jr>.cb.a{top:-60px}.jr>.cb.z{bottom:-60px}#hero .cb{bottom:-68px}.pn{height:80px;background-size:862px 80px!important}}
+@media(max-width:374px){.nav{gap:8px;padding:12px 14px}.nav>a:first-child{font-size:16px}.nav .btn{padding:9px 13px;font-size:15px}}@media(min-width:375px) and (max-width:480px),(min-width:340px) and (max-width:374px){.nav{gap:12px}}@media(max-height:520px){#id{zoom:.56}}
+/* ===== photos: the whole head is always inside the frame ===== */
+.jr figure{position:relative}.jr figure img{position:absolute;max-width:none;transform:none}.jr li.on figure img{transform:none}
+#me{transform-origin:50% 100%}
+@media(orientation:landscape) and (min-height:521px){#hero{padding-bottom:96px}#hero h1{font-size:clamp(38px,min(6vw,8.6svh),92px)}#skills h2{left:78%;top:96px;font-size:clamp(26px,3.1vw,60px)}}
+.pk{height:60%}.pk>div{height:calc(72% + var(--s)*8%);padding-top:clamp(110px,19vh,170px)}.pk>div:nth-child(1){--s:3!important}.pk>div:nth-child(2){--s:0!important}.pk>div:nth-child(3){--s:1!important}.pk>div:nth-child(4){--s:2!important}
+#skills{height:520vh}#skills h2{will-change:transform}
+form .btn{margin:4px 6px 4px 0}
+#hero h1,.pan h2,.pan h3{overflow-wrap:break-word}
+@media(orientation:portrait){
+#hero{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:max(100svh,760px);padding:clamp(88px,12svh,170px) 0 0}#hero .w{width:100%}#hero .t{max-width:none}#hero h1{font-size:clamp(34px,10.4vw,92px)}#hero p{font-size:clamp(16px,2.6vw,24px)}
+#me{order:2;position:static;translate:none;margin:0 auto -6px;width:min(82vw,54svh,620px);height:auto}
+.jr ol{left:max(14px,calc(50vw - 300px));right:max(14px,calc(50vw - 300px));width:auto;top:78px;bottom:auto;translate:none;height:min(50svh,620px)}.jr li>div{padding:12px 16px 14px}.jr li p{font-size:15px}.jr li h3{font-size:clamp(17px,4.6vw,24px)}
+}
+@media(orientation:portrait) and (max-height:620px){.jr li p{display:none}}
+@media(orientation:landscape) and (max-height:520px){
+#hero{min-height:max(100svh,360px);align-items:center;padding:74px 0 56px}#hero .t{max-width:58vw}#hero h1{font-size:clamp(28px,4.9vw,44px)}#hero p{font-size:15px;margin-top:10px}#me{height:auto;width:min(34vw,72svh);right:3vw;translate:none}
+.jr ol{left:16px;right:auto;top:80px;bottom:auto;translate:none;width:min(50vw,470px);height:calc(100svh - 124px)}.jr li{flex-direction:row}.jr figure{flex:0 0 46%;height:100%}.jr li>div{padding:14px;align-self:center;flex:1;min-width:0}.jr li h3{font-size:17px}.jr li p{font-size:14px;line-height:1.35}
+}
+/* phones and tablets held upright: film above, one skill peak at a time below, so nothing covers the face */
+@media(orientation:portrait),(max-height:520px){
+html:not(.still) .pk{display:block;inset:auto 0 0;height:43svh;z-index:2}html:not(.still) .pk>div{position:absolute;inset:0;height:100%;margin:0 auto!important;padding:13svh 17vw 10px;transform:translateY(105%)}.pk h3{font-size:clamp(20px,5.6vw,34px)!important;margin-bottom:12px!important}.pk .chips li{font-size:clamp(14px,2.4vw,20px)!important;padding:3px 11px!important}
+#skills video{top:64px;height:47svh;bottom:auto;object-position:43% 0;-webkit-mask:linear-gradient(#000 82%,#0000);mask:linear-gradient(#000 82%,#0000)}#skills video.full{-webkit-mask:none;mask:none}
+#skills h2{top:calc(64px + 43svh);width:max-content;max-width:94vw;white-space:nowrap;font-size:clamp(21px,6.6vw,50px);border-radius:16px}
+}
+@media(orientation:landscape) and (max-height:520px){html:not(.still) .pk{left:47%;right:0;height:64svh}html:not(.still) .pk>div{padding:20svh 9vw 6px;max-width:none}.pk h3{font-size:20px!important;margin-bottom:6px!important}.pk .chips li{font-size:13px!important;padding:2px 9px!important}#skills video{top:0;height:100%;width:56%;right:auto;-webkit-mask:linear-gradient(90deg,#000 80%,#0000);mask:linear-gradient(90deg,#000 80%,#0000)}#skills h2{left:73%;top:78px;font-size:22px}}
+html.still #skills{height:auto}html.still #skills video{position:relative;height:60svh;top:0;-webkit-mask:none;mask:none}html.still #skills .st{height:auto;padding-top:80px}html.still .pk{position:relative;inset:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));height:auto}html.still .pk>div{height:auto;min-height:340px;margin:0!important}html.still #skills h2{position:relative;margin:0 0 16px}
+.jr.static figure img{clip-path:none}
+</style></head>
+<body id="top"><a class="skip" href="#main">Skip to main content</a><header class="nav"><a href="#top">Krishnendu Roy</a><ul><li><a href="#projects">Projects</a></li><li><a href="#pr">PR &amp; Journey</a></li><li><a href="#skills">Skills</a></li><li><button data-open="cv">Résumé</button></li><li><button data-open="id">ID card</button></li></ul><a class="btn p" href="#contact">Let’s talk</a><button class="btn mb" aria-expanded="false">Menu</button></header>
+<div id="scene" aria-hidden="true"><canvas id="stars"></canvas><div id="sun"></div><div id="moon"></div>
+<div class="cl" style="top:20%;--t:70s"></div><div class="cl b" style="top:36%;--t:105s"></div><div class="cl c" style="top:11%;--t:140s"></div>
+<svg viewBox="0 0 2000 900" preserveAspectRatio="xMidYMax slice"><g data-d=".12"><path id="m1" d="M-60 1500L-40 530L14 543L69 489L136 532L186 548L234 499L303 513L355 492L425 474L487 455L533 476L606 374L658 340L729 319L784 360L830 418L872 513L923 349L975 225L1030 447L1080 394L1132 334L1176 520L1243 369L1295 483L1338 364L1411 387L1453 470L1520 470L1582 473L1630 519L1683 498L1724 551L1792 535L1836 513L1884 554L1931 521L1973 519L2060 1500Z"/><path id="m1b" d="M69 489L103 510L90 507L81 520L71 509L60 521L51 512L42 516ZM234 499L269 506L257 506L248 520L238 512L228 525L220 518L210 524ZM487 455L510 465L499 463L490 468L482 463L472 467L464 463L456 464ZM729 319L756 339L744 334L734 342L723 331L712 338L703 329L693 329ZM975 225L1003 336L992 308L983 351L975 294L965 330L957 281L949 287ZM1132 334L1154 427L1144 399L1137 432L1129 381L1120 407L1114 363L1106 364ZM1243 369L1269 426L1257 417L1248 455L1238 425L1228 458L1219 432L1210 445ZM1338 364L1374 375L1363 375L1354 410L1344 392L1334 424L1326 408L1316 423ZM1683 498L1704 524L1694 517L1687 526L1679 512L1671 520L1664 508L1657 508ZM1836 513L1860 534L1851 528L1844 536L1836 526L1828 532L1822 523L1814 524Z"/></g><g data-d=".3"><path id="m2" d="M-60 1500L-40 571L27 538L112 555L199 597L278 599L375 631L440 614L530 620L627 633L721 605L785 622L859 577L964 547L1042 578L1123 506L1213 611L1319 605L1382 549L1446 543L1527 569L1591 558L1682 532L1770 585L1843 558L1909 590L1980 619L2060 1500Z"/></g><g data-d=".55"><path id="m3" d="M-60 1500L-40 704L80 586L174 617L271 639L399 716L536 705L666 708L779 716L899 723L982 711L1085 683L1202 661L1287 668L1376 706L1487 697L1578 606L1662 606L1757 715L1842 657L1951 644L2060 1500Z"/></g><g data-d=".95"><path id="m4" d="M-60 1500V830L-60 824L-47 752L-34 824L-26 827L-13 744L-0 827L8 831L21 725L34 831L35 834L48 782L61 834L73 837L86 764L99 837L102 840L115 701L128 840L135 843L148 718L161 843L167 845L180 737L193 845L195 846L208 739L221 846L234 848L247 751L260 848L270 848L283 738L296 848L297 848L310 729L323 848L331 847L344 770L357 847L357 846L370 718L383 846L390 843L403 729L416 843L428 840L441 726L454 840L467 837L480 751L493 837L505 833L518 743L531 833L544 829L557 700L570 829L571 826L584 764L597 826L600 823L613 686L626 823L632 820L645 714L658 820L662 818L675 722L688 818L694 815L707 734L720 815L728 814L741 711L754 814L767 812L780 701L793 812L806 812L819 685L832 812L845 813L858 702L871 813L874 814L887 686L900 814L913 816L926 684L939 816L947 818L960 704L973 818L976 821L989 696L1002 821L1010 824L1023 748L1036 824L1037 827L1050 700L1063 827L1077 831L1090 773L1103 831L1114 835L1127 748L1140 835L1142 838L1155 761L1168 838L1179 841L1192 712L1205 841L1206 843L1219 738L1232 843L1232 845L1245 730L1258 845L1263 846L1276 717L1289 846L1303 848L1316 752L1329 848L1343 848L1356 770L1369 848L1370 848L1383 744L1396 848L1396 847L1409 779L1422 847L1428 845L1441 740L1454 845L1456 844L1469 790L1482 844L1494 841L1507 762L1520 841L1534 837L1547 706L1560 837L1565 834L1578 742L1591 834L1598 830L1611 722L1624 830L1633 827L1646 726L1659 827L1667 823L1680 689L1693 823L1700 820L1713 731L1726 820L1736 817L1749 746L1762 817L1767 815L1780 677L1793 815L1800 813L1813 714L1826 813L1826 813L1839 725L1852 813L1860 812L1873 760L1886 812L1895 812L1908 705L1921 812L1922 813L1935 706L1948 813L1954 814L1967 703L1980 814L1985 816L1998 702L2011 816L2021 819L2034 767L2047 819L2048 821L2061 710L2074 821L2060 1500Z"/></g></svg></div><div id="alt" aria-hidden="true"><i></i><b>Base camp</b></div><main id="main"><section id="hero"><img id="me" src="img/c-mine1.webp" alt="Krishnendu Roy smiling with arms crossed" width="563" height="653"><div class="w" style="position:relative"><div class="t"><h1>Engineering Intelligent Systems. Building Products That Matter.</h1><p>Computer Science &amp; Engineering student (2025–2029) at <strong>Academy of Technology</strong>, Kolkata. Building responsive full-stack applications and agentic systems with spec-driven engineering.</p><div class="acts"><a class="btn p" href="#projects">See projects</a><button class="btn" data-open="cv">Résumé</button></div></div></div><div class="cb" aria-hidden="true"></div></section>
+<div class="fl" aria-hidden="true"><i style="--c:#1769d2;--i:0;--y:0px"></i><i style="--c:#f4f1e8;--i:1;--y:10px"></i><i style="--c:#e0322f;--i:2;--y:18px"></i><i style="--c:#118a55;--i:3;--y:24px"></i><i style="--c:#ffc21c;--i:4;--y:29px"></i><i style="--c:#1769d2;--i:5;--y:32px"></i><i style="--c:#f4f1e8;--i:6;--y:34px"></i><i style="--c:#e0322f;--i:7;--y:34px"></i><i style="--c:#118a55;--i:8;--y:32px"></i><i style="--c:#ffc21c;--i:9;--y:29px"></i><i style="--c:#1769d2;--i:10;--y:24px"></i><i style="--c:#f4f1e8;--i:11;--y:18px"></i><i style="--c:#e0322f;--i:12;--y:10px"></i><i style="--c:#118a55;--i:13;--y:0px"></i></div><section id="projects"><div class="w head"><h2 class="h">Featured Projects</h2></div><div class="drift rope"><div class="track"><article class="cab" style="--c:#e0322f;--k:#ffffff"><div><h3>RapidCare</h3><p>Ambulance dispatch with live hospital bed tracking.</p><ul class="chips"><li>Node.js</li><li>Express</li><li>Leaflet.js</li></ul><div class="acts"><a class="btn p" href="https://rapidcare-4gzf.onrender.com/choose_User/" target="_blank" rel="noopener">Open</a><button class="btn" data-case="rapidcare" data-name="RapidCare">Details</button></div></div></article><article class="cab" style="--c:#1769d2;--k:#ffffff"><div><h3>MuleShield</h3><p>Spots money-mule networks with graph analysis.</p><ul class="chips"><li>Next.js</li><li>React</li><li>Python / TS</li></ul><div class="acts"><a class="btn p" href="https://muleshield-sooty.vercel.app" target="_blank" rel="noopener">Open</a><button class="btn" data-case="muleshield" data-name="MuleShield">Details</button></div></div></article><article class="cab" style="--c:#ffc21c;--k:#101a33"><div><h3>PujaGhar</h3><p>Purohit booking, puja supplies and daily Geeta Paath.</p><ul class="chips"><li>Next.js</li><li>React</li><li>Node.js</li></ul><div class="acts"><a class="btn p" href="https://pujopurohit.vercel.app" target="_blank" rel="noopener">Open</a><button class="btn" data-case="pujaghar" data-name="PujaGhar (শুভক্ষণ)">Details</button></div></div></article><article class="cab" style="--c:#118a55;--k:#ffffff"><div><h3>StockRiskAgent</h3><p>An AI agent that turns market data into risk reports.</p><ul class="chips"><li>TypeScript</li><li>Node.js</li><li>Agentic Loop</li></ul><div class="acts"><a class="btn p" href="https://github.com/krishnendu-developer05/stockriskagent" target="_blank" rel="noopener">GitHub</a><button class="btn" data-case="stockriskagent" data-name="StockRiskAgent">Details</button></div></div></article></div><div class="w" style="position:relative;margin-top:14px"><button class="btn pause">Pause</button></div></div></section>
+<section id="pr"><div class="w"><div class="pan"><h2 class="h">Leadership &amp; PR Journey</h2><div class="pg"><p class="lead">Bridging technical system architecture with authentic human connection, developer outreach, and collegiate leadership.</p><div><h3>Connecting Engineers, Sponsors &amp; Communities.</h3><p>Software is ultimately designed for human beings. My journey across campus technical societies, community outreach, and management teams gives me an instinct for user empathy, sponsor diplomacy, and team alignment that pure syntax cannot provide alone.</p></div></div></div></div></section><div class="jr" data-kind="hiker" data-camp="flag" data-flags="#e0322f,#1769d2,#ffc21c,#118a55" data-labels="B.Tech CSE|PR Team Member|PR Co-Lead|C0DE Community|Algorand Club|PR &amp; Media Drives|Google Developer Groups"><div class="cb a" aria-hidden="true"></div><div class="cb z" aria-hidden="true"></div><div class="st" style="background:linear-gradient(#3d9bf2,#cdebff)"><svg aria-hidden="true"><g class="cam"><path d="M-1200 2400V640L-40 641L90 592L231 561L351 676L462 663L603 687L690 654L837 668L945 654L1097 640L1240 649L1357 555L1476 650L1622 622L1721 469L1859 565L1996 676L2139 666L2287 680L2404 661L2516 696L3600 640V2400z" transform="translate(-600 0)" fill="#a9c4ea"/><path d="M-260 880L-166 852L-85 807L-25 748L89 711L171 649L240 610L326 578L392 522L484 502L584 433L669 389L746 345L809 327L900 261L1009 240L1069 199L1160 140L1197 192L1248 217L1337 259L1375 312L1420 357L1462 414L1510 434L1560 479L1627 548L1679 560L1726 638L1771 667L1836 712L1886 757L1945 799L2014 840L2050 880V2400H-260z" fill="#6f8fc9"/><path d="M1160 140L1162 211L1200 224L1159 355L1195 363L1275 446L1275 508L1272 540L1285 666L1290 717L1317 717L1339 827L1330 880L2050 880L2050 880L2014 840L1945 799L1886 757L1836 712L1771 667L1726 638L1679 560L1627 548L1560 479L1510 434L1462 414L1420 357L1375 312L1337 259L1248 217L1197 192L1160 140z" fill="#4f6eac"/><path d="M1160 140L1197 192L1248 217L1337 259L1290 300L1262 262L1240 322L1205 270L1180 330L1150 268L1118 318L1096 262L1050 292L900 261L1009 240L1069 199z" fill="#ffffff"/><path d="M1787 809l45 -9l23 16z" fill="#8fabdd" opacity=".5"/><path d="M1374 753l100 -12l50 16z" fill="#8fabdd" opacity=".5"/><path d="M1156 645l92 -10l46 16z" fill="#8fabdd" opacity=".5"/><path d="M907 562l105 -22l53 16z" fill="#8fabdd" opacity=".5"/><path d="M1039 806l80 -12l40 16z" fill="#8fabdd" opacity=".5"/><path d="M778 377l82 -12l41 16z" fill="#8fabdd" opacity=".5"/><path d="M1471 539l87 -16l44 16z" fill="#8fabdd" opacity=".5"/><path d="M623 471l69 -10l35 16z" fill="#8fabdd" opacity=".5"/><path d="M1655 600l101 -11l50 16z" fill="#8fabdd" opacity=".5"/><path d="M1492 780l106 -21l53 16z" fill="#8fabdd" opacity=".5"/><path d="M1448 719l72 -22l36 16z" fill="#8fabdd" opacity=".5"/><path d="M325 812l108 -18l54 16z" fill="#8fabdd" opacity=".5"/><path d="M1064 577l84 -21l42 16z" fill="#8fabdd" opacity=".5"/><path d="M1440 595l72 -20l36 16z" fill="#8fabdd" opacity=".5"/><path d="M895 783l91 -21l46 16z" fill="#8fabdd" opacity=".5"/><path d="M969 700l60 -13l30 16z" fill="#8fabdd" opacity=".5"/><path d="M485 689l122 -12l61 16z" fill="#8fabdd" opacity=".5"/><path d="M621 788l126 -18l63 16z" fill="#8fabdd" opacity=".5"/><path d="M1044 597l99 -16l49 16z" fill="#8fabdd" opacity=".5"/><path d="M752 507l86 -21l43 16z" fill="#8fabdd" opacity=".5"/><path d="M401 653l114 -18l57 16z" fill="#8fabdd" opacity=".5"/><path d="M411 787l107 -9l54 16z" fill="#8fabdd" opacity=".5"/><path d="M669 667l60 -20l30 16z" fill="#8fabdd" opacity=".5"/><path d="M1095 410l117 -11l58 16z" fill="#8fabdd" opacity=".5"/><path d="M1399 459l78 -18l39 16z" fill="#8fabdd" opacity=".5"/><path d="M999 375l55 -17l28 16z" fill="#8fabdd" opacity=".5"/><path d="M-1400 872Q-200 820 700 872T2900 860V2400H-1400z" fill="#2f8d63"/><path d="M-898 902l22 -117l22 117z" fill="#176446"/><path d="M-832 915l22 -51l22 51z" fill="#176446"/><path d="M-784 911l22 -61l22 61z" fill="#176446"/><path d="M-741 903l22 -77l22 77z" fill="#176446"/><path d="M-686 902l22 -61l22 61z" fill="#176446"/><path d="M-660 945l22 -93l22 93z" fill="#176446"/><path d="M-621 902l22 -74l22 74z" fill="#176446"/><path d="M-565 944l22 -104l22 104z" fill="#176446"/><path d="M-505 952l22 -103l22 103z" fill="#176446"/><path d="M-465 914l22 -83l22 83z" fill="#176446"/><path d="M-420 906l22 -72l22 72z" fill="#176446"/><path d="M-381 908l22 -111l22 111z" fill="#176446"/><path d="M-330 931l22 -78l22 78z" fill="#176446"/><path d="M-298 916l22 -117l22 117z" fill="#176446"/><path d="M-238 901l22 -79l22 79z" fill="#176446"/><path d="M-193 903l22 -60l22 60z" fill="#176446"/><path d="M-163 906l22 -61l22 61z" fill="#176446"/><path d="M-99 959l22 -86l22 86z" fill="#176446"/><path d="M-44 914l22 -120l22 120z" fill="#176446"/><path d="M-13 935l22 -68l22 68z" fill="#176446"/><path d="M39 943l22 -106l22 106z" fill="#176446"/><path d="M74 932l22 -80l22 80z" fill="#176446"/><path d="M112 925l22 -52l22 52z" fill="#176446"/><path d="M161 914l22 -101l22 101z" fill="#176446"/><path d="M207 914l22 -63l22 63z" fill="#176446"/><path d="M257 928l22 -86l22 86z" fill="#176446"/><path d="M305 913l22 -95l22 95z" fill="#176446"/><path d="M369 944l22 -117l22 117z" fill="#176446"/><path d="M401 935l22 -86l22 86z" fill="#176446"/><path d="M436 932l22 -79l22 79z" fill="#176446"/><path d="M485 948l22 -57l22 57z" fill="#176446"/><path d="M537 955l22 -86l22 86z" fill="#176446"/><path d="M590 959l22 -70l22 70z" fill="#176446"/><path d="M629 941l22 -51l22 51z" fill="#176446"/><path d="M667 950l22 -71l22 71z" fill="#176446"/><path d="M730 927l22 -51l22 51z" fill="#176446"/><path d="M768 912l22 -84l22 84z" fill="#176446"/><path d="M820 917l22 -55l22 55z" fill="#176446"/><path d="M859 905l22 -115l22 115z" fill="#176446"/><path d="M917 934l22 -63l22 63z" fill="#176446"/><path d="M952 945l22 -82l22 82z" fill="#176446"/><path d="M998 907l22 -59l22 59z" fill="#176446"/><path d="M1034 938l22 -110l22 110z" fill="#176446"/><path d="M1107 901l22 -98l22 98z" fill="#176446"/><path d="M1144 943l22 -104l22 104z" fill="#176446"/><path d="M1185 927l22 -75l22 75z" fill="#176446"/><path d="M1240 932l22 -69l22 69z" fill="#176446"/><path d="M1276 948l22 -117l22 117z" fill="#176446"/><path d="M1336 918l22 -109l22 109z" fill="#176446"/><path d="M1361 916l22 -84l22 84z" fill="#176446"/><path d="M1413 955l22 -98l22 98z" fill="#176446"/><path d="M1464 906l22 -107l22 107z" fill="#176446"/><path d="M1503 909l22 -120l22 120z" fill="#176446"/><path d="M1551 905l22 -55l22 55z" fill="#176446"/><path d="M1611 939l22 -119l22 119z" fill="#176446"/><path d="M1634 914l22 -71l22 71z" fill="#176446"/><path d="M1696 926l22 -98l22 98z" fill="#176446"/><path d="M1738 932l22 -58l22 58z" fill="#176446"/><path d="M1796 906l22 -103l22 103z" fill="#176446"/><path d="M1829 915l22 -100l22 100z" fill="#176446"/><path d="M1887 942l22 -82l22 82z" fill="#176446"/><path d="M1918 947l22 -120l22 120z" fill="#176446"/><path d="M1969 926l22 -60l22 60z" fill="#176446"/><path d="M1999 953l22 -92l22 92z" fill="#176446"/><path d="M2049 929l22 -86l22 86z" fill="#176446"/><path d="M2102 956l22 -100l22 100z" fill="#176446"/><path d="M2157 958l22 -83l22 83z" fill="#176446"/><path d="M2192 940l22 -102l22 102z" fill="#176446"/><path d="M2251 913l22 -110l22 110z" fill="#176446"/><path d="M2293 940l22 -78l22 78z" fill="#176446"/><path d="M2349 901l22 -94l22 94z" fill="#176446"/><path d="M2380 953l22 -100l22 100z" fill="#176446"/><path d="M2432 901l22 -107l22 107z" fill="#176446"/><path d="M2486 936l22 -101l22 101z" fill="#176446"/><path class="trail" d="M60 846C105 842 240 834 330 820C420 806 568 783 600 762C632 741 500 713 520 694C540 675 647 664 720 650C793 636 938 628 960 610C982 592 845 561 850 540C855 519 933 500 990 484C1047 468 1173 463 1190 444C1207 425 1093 394 1090 372C1087 350 1147 329 1170 312C1193 295 1233 284 1230 268C1227 252 1162 234 1150 214C1138 194 1158 161 1160 150" fill="none" stroke="#ffffffb0" stroke-width="7" stroke-dasharray="2 14" stroke-linecap="round"/><path class="done" d="M60 846C105 842 240 834 330 820C420 806 568 783 600 762C632 741 500 713 520 694C540 675 647 664 720 650C793 636 938 628 960 610C982 592 845 561 850 540C855 519 933 500 990 484C1047 468 1173 463 1190 444C1207 425 1093 394 1090 372C1087 350 1147 329 1170 312C1193 295 1233 284 1230 268C1227 252 1162 234 1150 214C1138 194 1158 161 1160 150" fill="none" stroke="#ffc21c" stroke-width="7" stroke-linecap="round"/><g class="camps"></g><g class="climber"><g transform="translate(0 -2) scale(1.15)"><g data-l="26" data-o="0 -24"><path d="M0-24 3-10 1 0h9" fill="none" stroke="#1c2238" stroke-width="6" stroke-linejoin="round"/></g><g data-l="-26" data-o="0 -24"><path d="M0-24-2-10-4 0h9" fill="none" stroke="#2c3454" stroke-width="6" stroke-linejoin="round"/></g><rect x="-19" y="-49" width="13" height="24" rx="5" fill="#ffc21c"/><path d="M-8-50Q0-55 7-49L8-22H-8z" fill="#e0322f"/><g data-l="16" data-o="4 -44"><path d="M3-44 15-34 20-38" fill="none" stroke="#e0322f" stroke-width="5.5" stroke-linecap="round"/><path d="M20-44 25 0" stroke="#5b3a1e" stroke-width="2.5"/></g><circle cx="2" cy="-60" r="8.5" fill="#a86a48"/><path d="M-8-61Q-6-73 4-71 12-69 11-61L15-59H-7z" fill="#ffc21c"/></g></g></g></svg><ol><li style="--c:#e0322f;--k:#fff"><figure><img data-f="0.27,0.17,0.67,0.57" src="img/mine-1.webp" alt="" loading="lazy"></figure><div><h3>Academy of Technology, Kolkata</h3><b>B.Tech CSE student</b><p>2025–2029. The climb starts here.</p></div></li><li style="--c:#1769d2;--k:#fff"><figure><img data-f="0.24,0.01,0.72,0.41" src="img/kurta.webp" alt="" loading="lazy"></figure><div><h3>IEI Students' Chapter of CSE, AOT</h3><b>PR Team Member</b><p>My first step into public relations.</p></div></li><li style="--c:#ffc21c;--k:#101a33"><figure><img data-f="0.33,0.35,0.59,0.6" src="img/pr-3.webp" alt="" loading="lazy"></figure><div><h3>IEI Students' Chapter of CSE, AOT</h3><b>PR Co-Lead</b><p>Collegiate outreach, departmental event coordination &amp; registration drives</p></div></li><li style="--c:#118a55;--k:#fff"><figure><img data-f="0.43,0.21,0.61,0.47" src="img/pr-1.webp" alt="" loading="lazy"></figure><div><h3>C0DE, Developers Community</h3><b>Outreach</b><p>Developer relations, cross-campus engineering networking &amp; sponsor diplomacy</p></div></li><li style="--c:#e0322f;--k:#fff"><figure><img data-f="0.51,0.31,0.81,0.57" src="img/mine-2.webp" alt="" loading="lazy"></figure><div><h3>Algorand Blockchain Club | AOT</h3><b>Core</b><p>Web3 workshops, student developer sessions &amp; community management</p></div></li><li style="--c:#1769d2;--k:#fff"><figure><img data-f="0.17,0.38,0.46,0.64" src="img/pr-2.webp" alt="" loading="lazy"></figure><div><h3>Collegiate PR &amp; Media Drives</h3><b>Active</b><p>Departmental campaigns, promotional outreach &amp; team alignment</p></div></li><li style="--c:#ffc21c;--k:#101a33"><figure><img data-f="0.29,0.29,0.55,0.55" src="img/mine-5.webp" alt="" loading="lazy"></figure><div><h3>Google Developer Groups on Campus, Academy of Technology</h3><b>PR Team Core Member</b><p>Core member of the PR team for the campus developer group.</p></div></li></ol><div class="bar"><i></i></div></div></div><div class="toast2"></div>
+<section id="skills"><div class="st"><video class="" src="img/clip.mp4" muted loop playsinline aria-label="Krishnendu in the mountains with snow peaks behind him"></video><h2 class="h">Verified Engineering Stack</h2><div class="pk"><div style="--c:#118a55;--k:#ffffff;--s:1"><h3>Programming Languages</h3><ul class="chips"><li>C</li><li>C++ (C++20)</li><li>JavaScript</li><li>TypeScript</li><li>Python</li></ul></div><div style="--c:#1769d2;--k:#ffffff;--s:3"><h3>Frontend Engineering</h3><ul class="chips"><li>React.js</li><li>Next.js (App Router)</li><li>HTML5</li><li>CSS3 &amp; Flex/Grid</li><li>Leaflet.js</li></ul></div><div style="--c:#ffc21c;--k:#101a33;--s:0"><h3>Backend &amp; Databases</h3><ul class="chips"><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>PostgreSQL</li><li>MongoDB</li></ul></div><div style="--c:#e0322f;--k:#ffffff;--s:2"><h3>AI &amp; Developer Tools</h3><ul class="chips"><li>Agentic Workflows</li><li>Prompt Engineering</li><li>Git &amp; GitHub</li><li>Docker</li><li>Vercel &amp; Render</li></ul></div></div></div></section>
+<section id="contact"><div class="pn" aria-hidden="true"></div><div class="w cg"><div><h2 style="font-size:clamp(42px,6vw,88px);margin-bottom:18px">Let’s Connect</h2><p style="font-size:20px">Open for software engineering opportunities, internships, and high-impact project collaborations.</p></div><div class="pan"><ul class="ch"><li><div><span>Phone</span><a href="tel:+916289433768">+91 6289433768</a></div><button class="btn" data-copy="6289433768">Copy</button></li><li><div><span>Email</span><a href="mailto:krishnenduroy607@gmail.com">krishnenduroy607@gmail.com</a></div><button class="btn" data-copy="krishnenduroy607@gmail.com">Copy</button></li><li><div><span>GitHub</span><a class="" href="https://github.com/krishnendu-developer05" target="_blank" rel="noopener">krishnendu-developer05</a></div><a class="btn" href="https://github.com/krishnendu-developer05" target="_blank" rel="noopener">Visit</a></li><li><div><span>LinkedIn</span><a class="" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank" rel="noopener">Krishnendu Roy</a></div><a class="btn" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank" rel="noopener">Connect</a></li></ul><form novalidate action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="367ee8bb-d5d8-45dc-bee3-c8f555124510"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden><div class="two"><label for="name">Your name<input id="name" name="name" autocomplete="name" placeholder="Alex Morgan"></label><label for="email">Your email<input id="email" name="email" type="email" autocomplete="email" placeholder="alex@company.com"></label></div><label for="subject">Subject<input id="subject" name="subject" placeholder="Software Engineering Role / Collaboration"></label><label for="message">Message<textarea id="message" name="message" placeholder="Describe the engineering opportunity or project..."></textarea></label><div class="msg" role="status"></div><div><button class="btn p">Send message</button></div></form></div></div></section></main><footer><div class="pn" aria-hidden="true"></div><div class="w"><div class="cols"><div><b>Krishnendu Roy</b><ul><li>Academy of Technology, Kolkata</li><li>B.Tech CSE (2025–2029)</li><li>Kolkata, WB, India</li></ul></div><div><b>Contact</b><ul><li><a href="tel:+916289433768">+91 6289433768</a></li><li><a href="mailto:krishnenduroy607@gmail.com">krishnenduroy607@gmail.com</a></li></ul></div><div><b>Socials</b><ul><li><a class="" href="https://github.com/krishnendu-developer05" target="_blank" rel="noopener">GitHub</a></li><li><a class="" href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank" rel="noopener">LinkedIn</a></li><li><a class="" href="https://x.com/Krishnendu41968" target="_blank" rel="noopener">Twitter / X</a></li></ul></div><div><b>Shipped projects</b><ul><li><a class="" href="https://rapidcare-4gzf.onrender.com/choose_User/" target="_blank" rel="noopener">RapidCare</a></li><li><a class="" href="https://muleshield-sooty.vercel.app" target="_blank" rel="noopener">MuleShield</a></li><li><a class="" href="https://pujopurohit.vercel.app" target="_blank" rel="noopener">PujaGhar (শুভক্ষণ)</a></li><li><a class="" href="https://github.com/krishnendu-developer05/stockriskagent" target="_blank" rel="noopener">StockRiskAgent</a></li></ul></div></div><p style="margin-top:34px;font-size:15px">© 2026 Krishnendu Roy. All rights reserved.</p></div></footer>
+<dialog id="case" aria-label="Case study"><div class="bar"><button class="btn" data-close>Close</button></div><div class="in"></div></dialog><dialog id="cv" aria-label="Curriculum vitae"><div class="bar"><button class="btn" data-close>Close</button></div><div class="in"><div>
         <div>
-          <a class="footer-link" href="#top">Back to top &uarr;</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- ============ 3D COCKPIT & CASE STUDY MODAL ============ -->
-  <div id="cockpitModal" class="preview-modal" role="dialog" aria-modal="true" aria-labelledby="cockpitTitle">
-    <div class="preview-cockpit-window" id="cockpitWindow">
-
-      <div class="cockpit-header">
-        <div class="cockpit-title-wrap">
-          <span class="brand-dot" aria-hidden="true"></span>
-          <span class="cockpit-title" id="cockpitTitle">SYSTEM COCKPIT // RAPIDCARE</span>
-        </div>
-        <button class="cockpit-close-btn" id="cockpitCloseBtn" aria-label="Close Cockpit"><span class="close-cross"
-            aria-hidden="true">&times;</span> <span>Back</span></button>
-      </div>
-
-      <div class="cockpit-nav-tabs">
-        <button class="cockpit-tab is-active" data-cockpit-tab="casestudy">13-Point Case Study</button>
-        <button class="cockpit-tab" data-cockpit-tab="code">C++ Algorithm Kernel</button>
-        <button class="cockpit-tab" data-cockpit-tab="telemetry">Live Telemetry</button>
-      </div>
-
-      <div class="cockpit-body">
-
-        <!-- Tab 1: 13-Point Case Study Pane -->
-        <div class="cockpit-pane is-active" id="pane-casestudy">
-          <div class="case-study-grid" id="caseStudyContent">
-            <!-- Dynamically populated via script.js -->
-          </div>
-        </div>
-
-        <!-- Tab 2: C++ Code Pane -->
-        <div class="cockpit-pane" id="pane-code">
-          <div class="code-box-header">
-            <span id="codeFileName">FastDispatch.cpp</span>
-            <button class="btn-minimal btn-minimal-ghost" id="copyCppBtn"
-              style="padding: 0.2rem 0.5rem; font-size: 0.72rem;">Copy C++</button>
-          </div>
-          <pre class="code-pre"><code id="codeBlock"></code></pre>
-        </div>
-
-        <!-- Tab 3: Telemetry Pane -->
-        <div class="cockpit-pane" id="pane-telemetry">
-          <div id="telemetryContentArea" style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.65;">
-            <!-- Dynamically populated -->
-          </div>
-        </div>
-
-      </div>
-
-      <div class="cockpit-footer">
-        <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-primary);">
-          ● STATUS: VERIFIED CLOUD RUNTIME
-        </div>
-        <div style="display: flex; gap: 0.6rem;">
-          <a id="cockpitLiveLink" class="btn-minimal btn-minimal-primary" href="#" target="_blank" rel="noopener">
-            <span>Launch App ↗</span>
-          </a>
-          <a id="cockpitCodeLink" class="btn-minimal btn-minimal-secondary" href="#" target="_blank" rel="noopener">
-            <span>Repository ↗</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ============ RESUME MODAL VIEWER ============ -->
-  <div id="resumeModal" class="preview-modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
-    <div class="resume-window">
-      <div class="modal-header">
-        <div class="modal-title" id="resumeModalTitle">Krishnendu Roy — Curriculum Vitae</div>
-        <button class="modal-close-btn" id="resumeCloseBtn" aria-label="Close Resume"><span class="close-cross"
-            aria-hidden="true">&times;</span> <span>Back</span></button>
-      </div>
-
-      <div class="resume-body">
-        <div class="resume-header">
           <div>
-            <h2 class="resume-name">Krishnendu Roy</h2>
-            <div class="resume-title-sub">Full-Stack Engineer &amp; PR Lead</div>
-            <div class="resume-location">Kolkata, West Bengal, India</div>
+            <h2>Krishnendu Roy</h2>
+            <div>Full-Stack Engineer &amp; PR Lead</div>
+            <div>Kolkata, West Bengal, India</div>
           </div>
-          <div class="resume-contact-links">
-            <div>Email: <a href="mailto:krishnenduroy607@gmail.com" class="text-emerald">krishnenduroy607@gmail.com</a>
+          <div>
+            <div>Email: <a href="mailto:krishnenduroy607@gmail.com">krishnenduroy607@gmail.com</a>
             </div>
-            <div>Phone: <a href="tel:+916289433768" class="text-emerald">+91 6289433768</a></div>
+            <div>Phone: <a href="tel:+916289433768">+91 6289433768</a></div>
             <div>GitHub: <a href="https://github.com/krishnendu-developer05" target="_blank" rel="noopener"
-                class="text-emerald">github.com/krishnendu-developer05</a></div>
+               >github.com/krishnendu-developer05</a></div>
             <div>LinkedIn: <a href="https://www.linkedin.com/in/krishnendu-roy-975970386" target="_blank" rel="noopener"
-                class="text-emerald">linkedin.com/in/krishnendu-roy</a></div>
+               >linkedin.com/in/krishnendu-roy</a></div>
           </div>
         </div>
 
-        <div class="resume-block">
+        <div>
           <h3>Education</h3>
-          <div style="font-weight: 600; color: var(--text-primary);">Bachelor of Technology (B.Tech) in Computer Science
+          <div>Bachelor of Technology (B.Tech) in Computer Science
             &amp; Engineering</div>
-          <div style="color: var(--accent-primary); font-family: var(--font-mono); font-size: 0.82rem;">Academy of
+          <div>Academy of
             Technology, Kolkata &middot; 2025 &ndash; 2029</div>
-          <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.35rem;">
+          <div>
             Coursework: Data Structures &amp; Algorithms, Object-Oriented Programming (C++), Operating Systems, Database
             Management Systems, Computer Networks.
           </div>
         </div>
 
-        <div class="resume-block">
+        <div>
           <h3>Leadership &amp; Public Relations</h3>
-          <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6;">
+          <div>
             <strong>IEI Students' Chapter of CSE — AOT:</strong> PR Co-Lead / PR Associate &middot; PR Team Core
             Member<br />
             <strong>C0DE — Developers Community:</strong> PR and Outreach Lead<br />
@@ -1200,45 +188,45 @@
           </div>
         </div>
 
-        <div class="resume-block">
+        <div>
           <h3>Key Shipped Projects</h3>
-          <div style="margin-bottom: 0.85rem;">
-            <div style="font-weight: 600; color: var(--text-primary);">RapidCare &mdash; Emergency Medical Dispatch
+          <div>
+            <div>RapidCare &mdash; Emergency Medical Dispatch
               Platform (Live on Render)</div>
-            <div style="font-size: 0.85rem; color: var(--text-muted);">
+            <div>
               Online ambulance booking platform with automated nearest-driver assignment, Leaflet.js GPS tracking, and
               real-time hospital bed vacancy directory.
             </div>
           </div>
-          <div style="margin-bottom: 0.85rem;">
-            <div style="font-weight: 600; color: var(--text-primary);">MuleShield &mdash; Financial Crime Forensic
+          <div>
+            <div>MuleShield &mdash; Financial Crime Forensic
               Engine (Live Prototype)</div>
-            <div style="font-size: 0.85rem; color: var(--text-muted);">
+            <div>
               Graph-based financial forensic engine identifying multi-hop mule networks, circular transaction cycles,
               and rapid pass-through fund velocities using Tarjan SCC.
             </div>
           </div>
-          <div style="margin-bottom: 0.85rem;">
-            <div style="font-weight: 600; color: var(--text-primary);">PujaGhar &mdash; Cultural Heritage &amp; Ritual
+          <div>
+            <div>PujaGhar &mdash; Cultural Heritage &amp; Ritual
               Platform (Production Live)</div>
-            <div style="font-size: 0.85rem; color: var(--text-muted);">
+            <div>
               Digital cultural operating system connecting Bengali families with verified purohits, ritual supplies
               marketplace (Pujar Haat), and daily scripture interpretations.
             </div>
           </div>
           <div>
-            <div style="font-weight: 600; color: var(--text-primary);">StockRiskAgent &mdash; Autonomous Market Risk
+            <div>StockRiskAgent &mdash; Autonomous Market Risk
               Intelligence Agent (TypeScript)</div>
-            <div style="font-size: 0.85rem; color: var(--text-muted);">
+            <div>
               Multi-step autonomous agent that plans, gathers real-time market data, calculates portfolio beta/drawdown
               risk, and synthesizes structured hedging advisories.
             </div>
           </div>
         </div>
 
-        <div class="resume-block">
+        <div>
           <h3>Technical Skills</h3>
-          <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7;">
+          <div>
             <strong>Languages:</strong> C, C++, JavaScript (ES6+), TypeScript, Python<br />
             <strong>Frontend:</strong> React, Next.js, HTML5, CSS3, Responsive Design, Leaflet.js<br />
             <strong>Backend &amp; DB:</strong> Node.js, Express, REST APIs, PostgreSQL, MongoDB<br />
@@ -1247,34 +235,31 @@
         </div>
       </div>
 
-      <div class="modal-footer">
-        <button class="btn-minimal btn-minimal-primary" id="printResumeBtn">
-          <span>Print / Save PDF</span>
-        </button>
-        <button class="btn-minimal btn-minimal-secondary" id="copyMarkdownResumeBtn">
-          <span>Copy Markdown CV</span>
-        </button>
-        <button class="btn-minimal btn-minimal-ghost" id="resumeFooterCloseBtn">
-          <span>Close</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ============ FLOATING BACK TO TOP BUTTON ============ -->
-  <button class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top" title="Scroll to top">
-    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M18 15l-6-6-6 6"/>
-    </svg>
-  </button>
-
-  <!-- ============ TOAST NOTIFICATION ============ -->
-  <div class="toast-notice" id="toastNotice" role="alert" aria-live="polite">
-    <span class="toast-text">Copied to clipboard</span>
-  </div>
-
-  <!-- Interactive JavaScript Engine -->
-  <script src="script.js?v=22" defer></script>
-</body>
-
-</html>
+      </div></dialog><dialog id="id" aria-label="ID card"><button class="id" aria-label="Krishnendu Roy ID card. Select to flip."><span class="a"><img src="img/id-front.webp" alt=""><span class="t"><strong>Krishnendu Roy</strong>krishnenduroy607@gmail.com</span></span><span class="b"><img src="img/qr.webp" alt="QR code"></span></button><p style="margin-top:16px">Select the card to flip it</p><div class="bar"><button class="btn" data-close>Close</button></div></dialog><div class="toast" role="status"></div>
+<script src="js/cases.js"></script><script>window.PROJ={"rapidcare": {"k": "rapidcare", "n": "RapidCare", "brief": "Synchronized emergency ambulance dispatch platform with automated nearest-driver assignment and live hospital bed vacancy tracking.", "prob": "Manual phone dispatch and lack of bed visibility cause critical transit delays in emergencies. RapidCare solves this with real-time GPS telemetry via Leaflet.js and live hospital synchronization.", "f": ["OTP-verified booking state machine with nearest-driver allocation.", "Turn-by-turn live coordinate tracking via Leaflet.js &amp; OpenStreetMap.", "Hospital bed vacancy &amp; ICU directory with inbound patient triage."], "s": ["Node.js", "Express", "Leaflet.js", "PostgreSQL", "C++ Dispatch"], "live": ["https://rapidcare-4gzf.onrender.com/choose_User/", "Launch app"], "code": ["https://github.com/krishnendu-developer05/RAPIDCARE_SIH", "GitHub code"]}, "muleshield": {"k": "muleshield", "n": "MuleShield", "brief": "Graph-based financial forensic engine analyzing account relationships, circular transaction cycles, and rapid pass-through velocities.", "prob": "Criminal syndicates disperse stolen funds across fast-payment networks through chains of mule accounts. MuleShield uses graph topology algorithms (Tarjan SCC, DFS) to isolate high-risk money-mule rings.", "f": ["Multi-hop graph cycle traversal and circular layering heuristics.", "Rapid pass-through fund velocity and smurfing detection.", "Forensic investigator dashboard with risk-gated intervention concept."], "s": ["Next.js", "React", "Python / TS", "Graph DFS", "C++ Kernels"], "live": ["https://muleshield-sooty.vercel.app", "Live prototype"], "code": ["https://github.com/krishnendu-developer05/MULESHILD", "GitHub code"]}, "pujaghar": {"k": "pujaghar", "n": "PujaGhar (শুভক্ষণ)", "brief": "Digital platform organizing verified Bengali purohit scheduling, authentic ritual supplies marketplace, and daily Geeta Paath discourses.", "prob": "Bengal's religious services sector is decentralized and lacks authentic booking or transparent pricing. PujaGhar connects families with verified purohits, samagri packages, and educational scriptures.", "f": ["Verified Purohit scheduling for pujas, homs, and yagyas.", "Pujar Haat: integrated ritual supplies and samagri marketplace.", "Geeta Paath: daily digitized shloka interpretations and translations."], "s": ["Next.js", "React", "Node.js", "Vercel", "C++ Search Trie"], "live": ["https://pujopurohit.vercel.app", "Explore PujaGhar"], "code": ["https://github.com/krishnendu-developer05", "GitHub profile"]}, "stockriskagent": {"k": "stockriskagent", "n": "StockRiskAgent", "brief": "Autonomous TypeScript risk agent executing multi-step tool calling loops to assess market volatility, beta, and downside Value-at-Risk (VaR).", "prob": "Traders struggle to calculate cross-asset correlation risks and portfolio drawdown exposure during volatility spikes. StockRiskAgent decomposes risk queries, calls market tools, and produces structured risk reports.", "f": ["Autonomous tool-calling loop: plan, fetch, compute, report.", "Parametric portfolio volatility, beta calculation, and 95% VaR modeling.", "Strict JSON schema constraints preventing agent calculation hallucinations."], "s": ["TypeScript", "Node.js", "Agentic Loop", "Market APIs"], "live": ["https://github.com/krishnendu-developer05/stockriskagent", "GitHub code"], "code": null}};window.SEND_T={"kind": "plane", "sky": ["#2f8df0", "#ffd9a0"], "sun": "#fff3c4", "m": ["#8fb4e6", "#5c7fbf", "#1d6b4a"], "snow": "#fff", "flag": "#e0322f", "trail": "#fff", "msg": "Thank you for writing. I will reply soon."}</script><script src="js/site.js"></script><script src="js/journey.js"></script><script src="js/send.js"></script>
+<script>{
+/* the whole page is one day: dawn at the hero, night at the contact form */
+const KEY=[[0,'#ff9a6b','#ffe0a6','#ffb79a','#fff6e6','#f79a86','#ee8478','#d9626c'],[.16,'#5db4f5','#d8f1ff','#7fa8d6','#ffffff','#4d86b8','#2f7a5c','#134a35'],[.5,'#2f8df0','#bfe6ff','#6f9ad0','#ffffff','#3f79b3','#23805a','#0f4d34'],[.72,'#ff7a4d','#ffd36b','#d9748a','#ffe3b0','#a1456f','#5e2d5c','#2c1838'],[.9,'#0c1445','#4a2f7d','#3b3f86','#cfd6ff','#272a63','#171a45','#0a0d28'],[1,'#070b2a','#2a2166','#2c3176','#cfd6ff','#1e2155','#12143a','#070a20']];
+const sc=$('#scene'),sun=$('#sun'),moon=$('#moon'),st=$('#stars'),lay=$$('#scene g'),nav=$('.nav'),altI=$('#alt i'),altB=$('#alt b'),cl=$$('.cl');
+const M=['#m1','#m1b','#m2','#m3','#m4'].map(s=>$(s)),me=$('#me');
+{const d=Math.min(devicePixelRatio||1,2),x=st.getContext('2d');st.width=innerWidth*d;st.height=innerHeight*d;for(let i=0;i<260;i++){x.fillStyle='rgba(255,255,255,'+(.35+Math.random()*.65)+')';x.beginPath();x.arc(Math.random()*st.width,Math.random()*st.height*.75,(Math.random()*1.3+.4)*d,0,7);x.fill()}}
+const NAMES=['Base camp','Projects','PR & Journey','Skills','Summit'];const tops=['#projects','#pr','#skills','#contact'].map(s=>$(s));
+onScroll((y,h,p)=>{let i=0;while(i<KEY.length-2&&p>KEY[i+1][0])i++;const A=KEY[i],B=KEY[i+1],t=clamp((p-A[0])/(B[0]-A[0])),c=k=>mix(A[k],B[k],t);
+ sc.style.background=`linear-gradient(${c(1)},${c(2)} 78%)`;M.forEach((e,k)=>e.setAttribute('fill',c(k+3)));
+ const W=innerWidth,sp=clamp(p/.82),sx=W*(.12+.8*sp),sy=h*(.62-Math.sin(sp*Math.PI)*.52+(p>.74?(p-.74)*3:0));sun.style.transform=`translate(${sx-60}px,${sy}px)`;
+ const n=clamp((p-.78)/.12);moon.style.opacity=n;moon.style.transform=`translate(${W*(W<h?.80:.72)}px,${h*(.5-(W<h?.42:.34)*n)}px) scale(${W<h?.6:1})`;st.style.opacity=n;cl.forEach(e=>e.style.visibility=n>.6?'hidden':'');document.body.classList.toggle('n',n>.5);
+ if(!STILL)lay.forEach(g=>g.setAttribute('transform',`translate(0 ${p*+g.dataset.d*430})`));
+ nav.classList.toggle('s',y>60);altI.style.transform=`scaleY(${p})`;altB.style.bottom=p*100+'%';let k=0;tops.forEach((e,j)=>{if(e.getBoundingClientRect().top<h*.6)k=j+1});altB.textContent=NAMES[k];
+ if(STILL)return;me.style.transform=`translateY(${y*.22}px) scale(${1+y/h*.08})`;
+});
+drift($('.rope'),46);const vid=$('main video');seen(vid,o=>{if(o&&!STILL)vid.play().catch(()=>{});else vid.pause()});
+const sk=$('#skills'),pk=$$('.pk>div'),hd=$('#skills h2'),st2=$('#skills .st'),A=[[50,24],[62,46],[70,40],[88,82],[12,82],[30,48],[38,54],[44,38]],B=[[50,-60],[100,-20],[140,-10],[160,140],[-60,140],[-40,-10],[0,-20],[30,-50]],one=matchMedia('(orientation:portrait),(max-height:520px)'),land=matchMedia('(orientation:landscape)');
+const E3=t=>1-Math.pow(1-clamp(t),3),SS=t=>{t=clamp(t);return t*t*(3-2*t)};let fin=false,qs=0,grow=0,rf=0,skv=0;
+const film=()=>{rf=0;const want=fin?clamp((vid.currentTime-4.1)/1.5):0;grow+=(want-grow)*(fin?1:.2);if(grow<.002)grow=0;if(one.matches){const g=SS(grow),t=land.matches?0:64*(1-g),H=st2.clientHeight;vid.classList.toggle('full',g>.6);if(land.matches)vid.style.width=lerp(56,100,g)+'%';else{vid.style.top=t+'px';vid.style.height=lerp(H*.47,H,g)+'px'}}else{vid.style.top=vid.style.height=vid.style.width='';vid.classList.remove('full')}if(skv&&(fin||grow))rf=requestAnimationFrame(film)};
+const skills=()=>{if(STILL)return;const q=qs,e=SS(q/.16);vid.style.clipPath=e>.995?'none':'polygon('+A.map((p,i)=>lerp(p[0],B[i][0],e)+'% '+lerp(p[1],B[i][1],e)+'%').join(',')+')';
+pk.forEach((d,i)=>{let y,on;if(one.matches){const a=.13+i*.155,b=a+.155;y=1-E3((q-a)/.07)+SS((q-b)/.05);on=q>a+.03&&q<b+.05}else{y=1-E3((q-.15-i*.06)/.16)+SS((q-.62-i*.02)/.12);on=q>.25+i*.06}d.style.transform=`translateY(${y*108}%)`;$$('li',d).forEach((l,j)=>l.style.transitionDelay=on?j*40+'ms':'0ms');$$('li',d).forEach(l=>l.classList.toggle('on',on))});
+const o=SS((q-.74)/.07);hd.style.transform=`translateY(${-o*30}px)`;hd.style.opacity=1-o;const f=q>.76;if(f!==fin){fin=f;vid.loop=!f;if(f){vid.currentTime=3.6;vid.playbackRate=1.4;vid.play().catch(()=>{})}else{vid.playbackRate=1;vid.play().catch(()=>{})}}if(!rf)rf=requestAnimationFrame(film)};
+onScroll((y,h)=>{qs=through(sk,h);skills()});seen(sk,v=>{skv=v;if(v)skills()},{threshold:0});addEventListener('resize',()=>{vid.style.top=vid.style.height=vid.style.width='';skills()});
+/* photos: scale and place each one so the whole head stays inside its frame on every screen */
+const fit=im=>{const b=im.parentNode,W=b.clientWidth,H=b.clientHeight,w=im.naturalWidth,h=im.naturalHeight;if(!W||!w)return;const f=im.dataset.f.split(',').map(Number),fw=(f[2]-f[0])*w,fh=(f[3]-f[1])*h,cov=Math.max(W/w,H/h),s=Math.max(cov,Math.min(cov*1.7,.62*H/fh,.6*W/fw)),cx=(f[0]+f[2])/2*w*s,cy=(f[1]+f[3])/2*h*s;const x=Math.min(0,Math.max(W-w*s,W/2-cx)),y=Math.min(0,Math.max(H-h*s,H*.47-cy));im.style.cssText=`width:${w*s}px;height:${h*s}px;left:${x}px;top:${y}px;object-fit:fill`};
+const ro=new ResizeObserver(L=>L.forEach(e=>{const i=$('img[data-f]',e.target);i&&fit(i)}));$$('img[data-f]').forEach(i=>{i.loading='eager';ro.observe(i.parentNode);i.addEventListener('load',()=>fit(i));fit(i)});}</script></body></html>
