@@ -21,7 +21,7 @@ The page is one mountain day, from sunrise to starlight, in light and dark mode.
 
 - `index.html`: content, page styles and page script
 - `css/base.css`: shared styles
-- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `love.js` (counter), `flags.js`, `micro.js`, `cases.js` (project details)
+- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `love.js` (counter), `flags.js`, `micro.js`, `mascot.js` and `end.js` (the last screen: Krishnendu’s Camp), `cases.js` (project details)
 - `img/`: photos, film and icons
 
 Plain HTML, CSS and JavaScript. No build step. Font: Mona Sans.
