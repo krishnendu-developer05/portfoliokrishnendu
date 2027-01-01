@@ -28,7 +28,7 @@ $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()
 $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=k=>f.elements[k].value.trim(),m=$('.msg');const bad=v('name').length<2?['name','Please enter your name (minimum 2 characters).']:!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))?['email','Please enter a valid email address.']:v('subject').length<3?['subject','Please enter a subject (minimum 3 characters).']:v('message').length<10?['message','Please enter a message (minimum 10 characters).']:0;
  if(bad){m.textContent=bad[1];f.elements[bad[0]].focus()}else{m.textContent='';sendMail(f,m)}})}
 
-if(STILL||matchMedia('(prefers-reduced-motion: reduce)').matches){const b=document.createElement('button');b.className='mo';b.textContent=STILL?'Turn animations on':'Turn animations off';b.onclick=()=>{try{localStorage.setItem('motion',STILL?'on':'off')}catch(e){}location.reload()};$('footer .eb').append(b)}
+if(STILL||matchMedia('(prefers-reduced-motion: reduce)').matches){const b=document.createElement('button');b.className='mo';b.textContent=STILL?'Turn animations on':'Turn animations off';b.onclick=()=>{try{localStorage.setItem('motion',STILL?'on':'off')}catch(e){}location.reload()};$('footer .w').append(b)}
 
 /* contact form: delivers through Web3Forms, and the summit animation plays only after the message is accepted */
 async function sendMail(f,m){const v=n=>f.elements[n].value.trim(),b=f.querySelector('button.p'),label=b.textContent;if(b.disabled)return;if(f.elements.botcheck.checked)return;b.disabled=true;b.textContent='Sending…';m.textContent='Sending your message…';
