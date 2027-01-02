@@ -10,7 +10,7 @@ Personal engineering portfolio of **Krishnendu Roy** — Full-Stack Engineer and
 
 The page is one mountain day, from sunrise to starlight, in light and dark mode.
 
-- **Featured projects** ride past as cable cars you can swipe, with a details dialog for each.
+- **Featured projects** hang on a ropeway: the scroll brings each card to the middle, and a mountain ridge opens it into a full-screen project. On phones one swipe shows one project.
 - **Leadership & PR journey** is a scroll-driven climb: each role appears at its own stop on the trail.
 - **Verified engineering stack** rises as mountains over a short film.
 - **About** covers how I work, my strengths, education and what I enjoy outside code.
@@ -21,7 +21,7 @@ The page is one mountain day, from sunrise to starlight, in light and dark mode.
 
 - `index.html`: content, page styles and page script
 - `css/base.css`: shared styles
-- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `love.js` (counter), `flags.js`, `micro.js`, `mascot.js` and `end.js` (the last screen: Krishnendu’s Camp), `cases.js` (project details)
+- `js/`: `site.js` (helpers, dialogs, form), `journey.js` (the climb), `send.js` (message animation), `love.js` (counter), `flags.js`, `show.js` (the ropeway of projects), `micro.js`, `mascot.js` and `end.js` (the last screen: Krishnendu’s Camp), `cases.js` (project details)
 - `img/`: photos, film and icons
 
 Plain HTML, CSS and JavaScript. No build step. Font: Mona Sans.

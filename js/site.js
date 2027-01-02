@@ -1,5 +1,7 @@
 /* Shared behaviour for all demos */
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+/* the tallest screen seen so far; phones grow when their address bar hides */
+{let w=0,m=0;const f=()=>{if(innerWidth!==w){w=innerWidth;m=0}if(innerHeight>m){m=innerHeight;document.documentElement.style.setProperty('--ih',m+'px')}};f();addEventListener('resize',f)}
 const STILL=document.documentElement.classList.contains('still'),clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),lerp=(a,b,t)=>a+(b-a)*t;
 /* sections are measured once and again only when the page changes size, so scrolling never has to measure anything */
 const geo=new Map();let PH=0;const box=e=>{let g=geo.get(e);if(!g){const r=e.getBoundingClientRect();geo.set(e,g={top:r.top+scrollY,h:r.height})}return g},remeasure=()=>{geo.clear();PH=0;queue()};
@@ -28,7 +30,7 @@ $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()
 $('form').addEventListener('submit',e=>{e.preventDefault();const f=e.target,v=k=>f.elements[k].value.trim(),m=$('.msg');const bad=v('name').length<2?['name','Please enter your name (minimum 2 characters).']:!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))?['email','Please enter a valid email address.']:v('subject').length<3?['subject','Please enter a subject (minimum 3 characters).']:v('message').length<10?['message','Please enter a message (minimum 10 characters).']:0;
  if(bad){m.textContent=bad[1];f.elements[bad[0]].focus()}else{m.textContent='';sendMail(f,m)}})}
 
-if(STILL||matchMedia('(prefers-reduced-motion: reduce)').matches){const b=document.createElement('button');b.className='mo';b.textContent=STILL?'Turn animations on':'Turn animations off';b.onclick=()=>{try{localStorage.setItem('motion',STILL?'on':'off')}catch(e){}location.reload()};$('footer .w').append(b)}
+if(STILL||matchMedia('(prefers-reduced-motion: reduce)').matches){const b=document.createElement('button');b.className='mo';b.textContent=STILL?'Turn animations on':'Turn animations off';b.onclick=()=>{try{localStorage.setItem('motion',STILL?'on':'off')}catch(e){}location.reload()};$('footer .eb').append(b)}
 
 /* contact form: delivers through Web3Forms, and the summit animation plays only after the message is accepted */
 async function sendMail(f,m){const v=n=>f.elements[n].value.trim(),b=f.querySelector('button.p'),label=b.textContent;if(b.disabled)return;if(f.elements.botcheck.checked)return;b.disabled=true;b.textContent='Sending…';m.textContent='Sending your message…';
