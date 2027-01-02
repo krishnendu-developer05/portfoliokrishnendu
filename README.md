@@ -10,7 +10,7 @@ Personal engineering portfolio of **Krishnendu Roy** — Full-Stack Engineer and
 
 The page is one mountain day, from sunrise to starlight, in light and dark mode.
 
-- **Featured projects** hang on a ropeway: the scroll brings each card to the middle, and a mountain ridge opens it into a full-screen project. On phones one swipe shows one project.
+- **Featured projects** hang on a ropeway: the scroll brings each card to the middle, and a mountain ridge opens it into a full-screen project, with a small second screen that plays its workflow. On phones one swipe shows one project.
 - **Leadership & PR journey** is a scroll-driven climb: each role appears at its own stop on the trail.
 - **Verified engineering stack** rises as mountains over a short film.
 - **About** covers how I work, my strengths, education and what I enjoy outside code.
